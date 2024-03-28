@@ -1,4 +1,3 @@
-# The ESP32 and its peripherals
 ## Introduction
 In the past, micro-processors only contained the CPU (Central Processing Unit) and it had interfaces to external memory (non-volatile: ROM Read Only Memory and volatile RAM: Random Access Memory) and I/O (Input / Output) modules. Modern micro-controllers provide all this on a single chip.
 
