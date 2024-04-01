@@ -20,5 +20,7 @@ In addition to the micro-controller card we have a series of external devices:
 In order to connect these devices to the micro-controller card a bus system (WeMos D1 mini) is used providing 3 slots for 3 external cards (shields). The shields can also be vertically stacked.
 
 ![tripler bas](images/triple_base.png)
+
 The photo below shows the base board with the CPU card on the left the push button switch on the right.
 ![mounted_backplane.png](images/mounted_backplane.png)
+
