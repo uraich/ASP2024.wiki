@@ -12,5 +12,6 @@ In addition to the micro-controller card we have a series of external devices:
 * barometric pressure sensor
 * OLED 128x64 pixel display
 * a stepping motor with controller/driver card
-This devices will be described as soon as we will use them
+
+These devices will be described as soon as we will use them
 
