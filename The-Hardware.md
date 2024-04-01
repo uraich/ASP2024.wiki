@@ -17,7 +17,7 @@ In addition to the micro-controller card we have a series of external devices:
 * OLED 128x64 pixel display
 * a stepping motor with controller/driver card
 
-In order to connect these devices to the micro-controller card a bus system (WeMos D1 mini) is used providing 3 slots for 3 external cards (shields). The shields can also be vertically stacked.
+In order to connect these devices to the micro-controller card a bus system (WeMos D1 mini) is used providing 3 slots for the CPU card and 2 external cards (shields). The shields can also be vertically stacked, thus providing more slots for extension cards.
 
 ![tripler bas](images/triple_base.png)
 
