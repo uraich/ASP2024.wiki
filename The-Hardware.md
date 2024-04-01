@@ -5,7 +5,11 @@ The CPU card also provides a user programmable **LED** (**L**ight **E**mmitting 
 
 ![esp32V1.png](images/esp32V1.png)
 
-On the bottom right of the photo, you see 2 LEDs. The lower one marked ON (upside down) shows if power is supplied to the board, the upper one is the user programmable one. There is a push button marked RST, which resets the ESP32
+On the bottom right of the photo, you see 2 LEDs. The lower one marked ON (upside down) shows if power is supplied to the board, the upper one is the user programmable one. There is a push button marked RST, which resets the ESP32.
+
+The pinout of the CPU card as well as the names of the WeMos D1 mini bus (see below) are shown on this scheme.
+
+![ESP32WROOM pinout](images/esp32_wroom_pinout.png)  
 
 ## The backplane
 In addition to the micro-controller card we have a series of external devices:
@@ -19,7 +23,7 @@ In addition to the micro-controller card we have a series of external devices:
 
 In order to connect these devices to the micro-controller card a bus system (WeMos D1 mini) is used providing 3 slots for the CPU card and 2 external cards (shields). The shields can also be vertically stacked, thus providing more slots for extension cards.
 
-![tripler bas](images/triple_base.png)
+![tripler base](images/triple_base.png)
 
 The photo below shows the base board with the CPU card on the left the push button switch on the right.
 
