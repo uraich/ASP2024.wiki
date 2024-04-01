@@ -1,7 +1,16 @@
-## Introduction
-In the past, micro-processors only contained the **CPU** (**C**entral **P**rocessing **U**nit) and it had interfaces to external memory (non-volatile: **ROM** **R**ead **O**nly **M**emory and volatile **RAM**: **R**andom **A**ccess **M**emory) and **I/O** (**I**nput / **O**utput) modules. Modern micro-controllers provide all this on a single chip.
-
-CPUs only understand binary coded instructions and each CPU uses its own instruction set. Formally, programs were written in assembly language, which is a one to one translation between (somewhat) human readable code and the binary machine code. This implies that the programmer had to understand all the details of the processor and its instruction set and a program written for one machine would not run on the other. Writing an assembly language program can be a daunting task, knowing that a modern 4 US$ processor is described in a manual that easily exceeds 1000 pages. In order to facilitate the programming task, high level languages have been invented, which abstract the programming problem, giving the programmer a tool, in which he can (more) easily express the algorithm he wants to implement. In this case a **compiler** is needed to convert the high level program into assembly language for the target processor and finally into its binary machine code.
-
-In the special case of an **interpreter**, high level code is translated on the fly into intermediate byte code by an interpreter and executed in a virtual machine. This method is used by the Python language and its stripped down micro-controller version MicroPython. The MicroPython interpreter and virtual machine are already installed in flash memory of your ESP32 CPU card. The advantage of the interpreter is that high level instructions can be executed without previous compilation. The disadvantage however is generally slower execution speed. 
+## The CPU card
+In order to read out sensors and to control the actuators, programs must be written, which are executed by a micro-controller. We will use the (Micro)Python language, which is an interpreted high level computer language. As it is particularly easy to learn, it is well suited for this workshop. Interpreted languages need an interpreter installed on the micro-controller card.
+The most important element in our laboratory system is therefore the **CPU** (**C**entral **P**rocessing **U**nit) card whose main element is the micro-controller. This chip provides not only the processor but also **RAM** (**R**andom **A**ccess **M**emory) into which the programs will be loaded, and flash memory, containing the MicroPython interpreter. In addition we find a series of interfaces allowing to easily connect the sensors and actuators as well as WiFi and BlueTooth interfaces for network access.
+The CPU card also provides a user programmable **LED** (**L**ight **E**mmitting **D**iode) which we will use  in order to understand how external devices can be controlled.
+  
+## The backplane
+In addition to the micro-controller card we have a series of external devices:
+* a simple push button switch, simulating digital input signals
+* a rgb LED ring
+* 10 k&Omega; potentiometer simulating analogue signals
+* temperature and humidity sensor
+* barometric pressure sensor
+* OLED 128x64 pixel display
+* a stepping motor with controller/driver card
+This devices will be described as soon as we will use them
 
