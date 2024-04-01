@@ -9,7 +9,7 @@ On the bottom right of the photo, you see 2 LEDs. The lower one marked ON (upsid
 
 The pinout of the CPU card as well as the names of the WeMos D1 mini bus (see below) are shown on this scheme.
 
-![ESP32WROOM pinout](images/esp32_wroom_pinout.png)  
+![ESP32WROOM pinout](images/esp32_wroom32_pinout.png)  
 
 ## The backplane
 In addition to the micro-controller card we have a series of external devices:
