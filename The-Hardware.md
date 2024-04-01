@@ -22,5 +22,6 @@ In order to connect these devices to the micro-controller card a bus system (WeM
 ![tripler bas](images/triple_base.png)
 
 The photo below shows the base board with the CPU card on the left the push button switch on the right.
+
 ![mounted_backplane.png](images/mounted_backplane.png)
 
