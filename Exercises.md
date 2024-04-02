@@ -71,4 +71,4 @@ You may copy/paste the result to a new editor window in _**thonny**_ and save th
 
 * run guplot
 * in gnuplot enter:
-* plot "your_data_file.dat" with lines
+    plot "your_data_file.dat" with lines
