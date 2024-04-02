@@ -13,7 +13,7 @@ Instead of working on the shell window, we will now write a Python script (a sma
 
 Now enter
 
-    print("Hello World!")
+   print("Hello World!")
 
 Finally, run the program by pressing the green button with the white triangle. You should see "Hello World!" printed in the shell window. This is what you should get:
 
