@@ -131,7 +131,7 @@ Write a program that linearly increases the light intensity of the user programm
 ## Exercise on analogue signals and the neopixel
 
 ### Reading an analogue signal level from the slider potentiometer
-* Read the documentation of the [ADC driver](https://docs.micropython.org/en/latest/esp32/quickref.html#adc-analog-to-digital-conversion)￼ in the MicroPython manual
+* Read the documentation of the [ADC driver](https://docs.micropython.org/en/latest/esp32/quickref.html#adc-analog-to-digital-conversion) in the MicroPython manual
 * Connect the potentiometer to the triple base according to the table in Analogue Signals#PotConnections
 * Create an ADC object and make sure you set the attenuator to 11 dB
 * Read the slider value every 100 ms and print its raw 12 bit value
