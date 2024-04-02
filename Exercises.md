@@ -76,3 +76,34 @@ You may copy/paste the result to a new editor window in _**thonny**_ and save th
 
 ![sin.png](images/gnuplot_sin.png)
 
+### Too easy? Calculate the throwing parabola
+If the above is too simple for you, you may try to calculate the throwing parabola. Let's say, a stone is thrown at a speed of 30m/s and an angle of 30° with respect to ground. Calculate the trajectory of the stone until it hits the ground. You may define a function trajectory, taking as parameters the initial speed, the angle and the time resolution for which you want to calculate the stone positions.
+
+    v_hor = v_initial * cos(angle)
+    v_ver = v_initial * sin(angle)
+    x(t) = v_hor * t
+    y(t) = v_ver * t - 1/2 * g * t**2
+
+Like this, you can easily calculate the trajectories for different angles and different initial speeds.
+
+![trajectories](images/trajectories.png)
+
+tp_10 is the trajectory for 10 degrees.
+
+tp_45 is the trajectory for 45 degrees.
+
+Plotting is done as described above. When plotting several data files, use
+
+    replot "data_file.dat" with lines
+
+in order to avoid deleting the previous plot.
+
+### Improving the program
+This program can further be improved by plotting the same number of points for each parabola. To achieve this, we can first calculate the total flight duration until the object hits the ground again:
+
+    vt = 1/2*g*t**2, v => 1/2*g*t, t= 2*v/g
+
+Then we calculate a fixed number of points (e.g. 50) for each parabola in a for loop.
+
+Like this, we can easily see that for an angle of 30° and 60° the distance covered is the same. This is also true for 10° and 80° or 20° and 70°.
+
