@@ -107,3 +107,48 @@ Then we calculate a fixed number of points (e.g. 50) for each parabola in a for 
 
 Like this, we can easily see that for an angle of 30° and 60° the distance covered is the same. This is also true for 10° and 80° or 20° and 70°.
 
+![trajectories_V2](images/trajectories_V2.png)
+
+## Exercises on the user LED on the CPU card
+Write a program that blinks the user programmable LED on the CPU card at a frequency of 1 Hz (500 ms on, 500 ms off)
+
+Write a function that blinks the LED once with a delay that is passed as a parameter:
+
+    def blink_once(delay): 
+
+Test the function with a main program calling it with different delays.
+
+Use the function to implement a program that blinks an SOS: 3 short pulses, followed by 3 long pulses, followed by 3 short pulses, followed by a 2s pause. You may use a 200 ms delay for the short pulses and 700 ms delay for the long ones.
+
+### Reading the pushbutton
+Write a program that reads the push button state every 100 ms and prints its state (pressed or released)
+
+Improve the program printing the state only when there was a state change.
+
+### Too easy? Change the light intensity on the LED using PWM
+Write a program that linearly increases the light intensity of the user programmable LED using Pulse Width Modulation ( PWM￼).
+
+## Exercise on analogue signals and the neopixel
+
+### Reading an analogue signal level from the slider potentiometer
+* Read the documentation of the ADC driver￼ in the MicroPython manual
+* Connect the potentiometer to the triple base according to the table in Analogue Signals#PotConnections
+* Create an ADC object and make sure you set the attenuator to 11 dB
+* Read the slider value every 100 ms and print its raw 12 bit value
+* Move the slider and observe the changes in the value
+
+###Controlling the rgb LED ring
+The LED ring consists of 7 WS2812B addressable and cascadable LEDs. Each rgb LED consists of 3 tiny single color LEDs emitting red, green and blue light. The color you finally see is the mixture between these color components. The MicroPython driver for this type of LED is called NeoPixel. ￼The color is defined as a tuple with three 8 bit color component intensities. 8 bits means that you can have values in the range 0..255. Since the LEDs are extremely bright, please restrict the values to 0..31.
+
+Write a program trying to find out to which physical LED an LED number corresponds to. Where on the LED ring is LED0, LED1 ...? Do this by lighting the LEDs one by one with only the red color component switched on. The green and blue are set to zero.
+
+Then change the color. Try all color combinations (31,0,0), (0,31,0), (0,0,31) but also (31,31,0), (31,0,31) ... Which colors do you get?
+
+You can further modify the colors by changing the intensity values. For example: (12,27,5) Play around trying to generate as many different colors as you like.
+
+You may have a look at the small project below and light the LEDs in the colors required by the project.
+
+### Too easy? Program the Color Wheel
+Write a program that shows all the colors of the color wheel on the LEDs of the rgb LED ring. The color on the LEDs will slowly change from red to yellow to green … to magenta to red.
+
+![color wheel](images/led_color_wheel.png)
