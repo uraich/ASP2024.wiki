@@ -126,7 +126,7 @@ Write a program that reads the push button state every 100 ms and prints its sta
 Improve the program printing the state only when there was a state change.
 
 ### Too easy? Change the light intensity on the LED using PWM
-Write a program that linearly increases the light intensity of the user programmable LED using Pulse Width Modulation ( PWM￼).
+Write a program that linearly increases the light intensity of the user programmable LED using Pulse Width Modulation ([PWM](https://docs.micropython.org/en/latest/esp32/quickref.html#pwm-pulse-width-modulation)).
 
 ## Exercise on analogue signals and the neopixel
 
