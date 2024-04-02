@@ -164,8 +164,8 @@ Very often, the color indicates the signal level: For low signal levels, we use 
 
 Here is the color sequence:
 
-| LED number|	color |
-|:---------:|:-------:|	 
+| LED number|	color |    |
+|:---------:|:-------:|:--:|	 
 | 1 |	blue |	(0,0,31) |
 | 2 |	cyan |	(0,31,31) |
 | 3 |	green |	find the |
