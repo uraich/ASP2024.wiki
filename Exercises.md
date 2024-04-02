@@ -5,7 +5,7 @@ Connect your ESP32 to the PC using the micro USB cable and start thonny. Locate 
 
 ### Playing with REPL
 print "Hello World!"
-calculate 127,9 * 157.6 * 17.2 /(3.5*2**4), 2\*\*4 means 2 to the power of 4
+calculate 127,9 * 157.6 * 17.2 /(3.5*2\*\*4), 2\*\*4 means 2 to the power of 4
 you may try to calculate e.g 2**4 separately first and check that you get the result expected
 continue experimenting with REPL
 ### Hello World
