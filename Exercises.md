@@ -17,7 +17,7 @@ Now enter
 
 Finally, run the program by pressing the green button with the white triangle. You should see "Hello World!" printed in the shell window. This is what you should get:
 
-[hello world](images/helloWorld.png)
+![hello world](images/helloWorld.png)
 
 ### Some Arithmetic
 Assign 2 values to 2 variables a and b. Calculate the sum, the difference, the product and the division and print the results. Start assigning integer values. Try integer and float division.
