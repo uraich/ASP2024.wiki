@@ -152,3 +152,26 @@ You may have a look at the small project below and light the LEDs in the colors 
 Write a program that shows all the colors of the color wheel on the LEDs of the rgb LED ring. The color on the LEDs will slowly change from red to yellow to green … to magenta to red.
 
 ![color wheel](images/led_color_wheel.png)
+
+## A small project
+As a small project, we are going to combine the reading of the ADC and the control of the rgb LED ring. As we saw, the ADC delivers values between 0 and 4095 (12 bits). We can divide this range in 7 slices, corresponding to the 7 LEDs in the ring. For the lowest slice, the top LED will be lit. Then we go clockwise around the ring: the next LED lit will be to the right of the first one. For the highest slice, the middle LED will be lit.
+
+In a first version, write a program that prints the LED number corresponding to the signal level on the slider. Make sure you get a value between 0 and 7.
+
+Then light the LED you found with a single color (e.g. green)
+
+Very often, the color indicates the signal level: For low signal levels, we use "cold" colors (blue, cyan) for higher levels we use "hot" colors (magenta, red, white). The color for the top LED will therefore be blue, the color for the middle LED will be white.
+
+Here is the color sequence:
+
+| LED number|	color |
+|:---------:|:-------:|	 
+| 1 |	blue |	(0,0,31) |
+| 2 |	cyan |	(0,31,31) |
+| 3 |	green |	find the |
+| 4 |	yellow | other |
+| 5 |	magenta	| colors |
+| 6 |	red |	yourself |
+| 0 |	white |
+	 
+When lighting the LED, use the color from the color table.
