@@ -58,4 +58,4 @@ While for the previous exercises as well as for programming the user LED we only
 
 | Push button front | Push button back |
 |:-----------------:|:----------------:|
-| ![push button front](push_button.png) | ![push button back](push_button_back.png) |
+| ![push button front](images/push_button.png) | ![push button back](images/push_button_back.png) |
