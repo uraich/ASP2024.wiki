@@ -58,4 +58,4 @@ Question: How often will Hello be printed?
     for i in range(5):          # range(x) creates a sequence of numbers starting from 0 and going up to, but not including x
         print("Hello")
 
-I guess, we are ready for some experiments Exercises#FirstSession
+I guess, we are ready for some experiments [FirstSession](Exercises#FirstSession)
