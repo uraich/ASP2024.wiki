@@ -1,6 +1,6 @@
 # First Python programs
 ## Introduction
-It is not possible to go through Python programming in just an hour. We will therefore learn only those features that are absolutely needed for the exercises. If you want to know a bit more, please go through Python tutorial.￼ It is worth the effort!
+It is not possible to go through Python programming in just an hour. We will therefore learn only those features that are absolutely needed for the exercises. If you want to know a bit more, please go through [Python tutorial](https://www.learnpython.org/).￼ It is worth the effort!
 
 ## Assignments and some simple arithmetic
     a=b+c 
@@ -27,15 +27,15 @@ In programming, you must often execute some code only if a condition is true and
 
 A typical conditional Python statement looks like this:
 
-   a=5
-   b=3
-   if a == 3:
-       print("a and b are equal")
-       print("They are still equal")
-   elif a < b:
-       print("a is smaller than b")
-   else:
-       print("a is bigger than c")
+    a=5
+    b=3
+    if a == 3:
+        print("a and b are equal")
+        print("They are still equal")
+    elif a < b:
+        print("a is smaller than b")
+    else:
+        print("a is bigger than c")
 
 Comparison operators are:
 
@@ -50,14 +50,14 @@ The computer is particularly good at doing repetitive task, tasks humans find bo
 
 There are different types of loops. The ones we will use are the while loop which runs as long as a certain condition is true and a for loop, which runs a predetermined number of times. Again the statements of the loop body are indented. Of course, you can create a loop with a loop, in which case the loop header of the inner loop will be indented once while the body of the inner loop will be indented twice.
 
-   while True:
+    while True:
         print("Hello")     # This will print Hello forever
 
-   a = 5
-   while a > 0:
-        print("Hello")
-        a = a - 1          # Decrement a by 1, this can be abbreviated by: a -= 1
-                           # The same holds for increment: a = a + 1 or a += 1
+    a = 5
+    while a > 0:
+         print("Hello")
+         a = a - 1          # Decrement a by 1, this can be abbreviated by: a -= 1
+                            # The same holds for increment: a = a + 1 or a += 1
 
 Question: How often will Hello be printed?
 
