@@ -36,7 +36,7 @@ In order to understand how to access GPIO line we must look up the MicroPython d
 The schematic diagram of the LED connection looks like this:
 
 ![LED circuit](images/led.png)
-￼	￼
+
 When the output level on GPIO 2 is zero, then there is no voltage across the LED and the resistor. The LED is switched off. If GPIO 2 is at high level, then there is a voltage of 3.3V across the LED and the resistor and the LED lights up. The 330 Ω resistor limits the current flowing through the LED to 10 mA.
 
 As you can see, MicroPython supplies a Python module named Pin, which is used to program GPIO pins. In order to control a LED the corresponding pin must be programmed to be an output line.
