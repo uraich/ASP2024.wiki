@@ -7,7 +7,7 @@ The CPU card also provides a user programmable **LED** (**L**ight **E**mmitting 
 
 On the bottom right of the photo, you see 2 LEDs. The lower one marked ON (upside down) shows if power is supplied to the board, the upper one is the user programmable one. There is a push button marked RST, which resets the ESP32.
 
-The pinout of the CPU card as well as the names of the WeMos D1 mini bus (see below) are shown on this scheme.
+The pinout of the CPU card as well as the names of the WeMos D1 mini bus (see below) are shown on this diagram.
 
 ![ESP32WROOM pinout](images/esp32_wroom32_pinout.png)  
 
