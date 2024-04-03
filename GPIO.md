@@ -20,12 +20,12 @@ As you can see, the pins on the triple board are marked, as are the ones on the 
 |:--------------------------:|:--------------------------------:|:---------------------------:|:--------------------------------:|
 | RST |  (Reset) |	RST |	Tx |	TXD |
 | A0  | (ADC)	 | SVP (IO36) |	Rx |	RXD |
-| D0 | IO26	 | D1	IO22 |     |        |
-| D5 |	IO18	 | D2	IO21 |     |        |
-| D5 |	IO19	 | D3	IO17 |     |        |
-| D7 |	IO23	| D4	IO16 |     |        |
-| D8 |	IO5	| GND	GND |      |        |
-| 3V3 |	3.3V	| 5V	VCC |      |        |
+| D0 | IO26	 | D1 |	IO22 |
+| D5 |	IO18	 | D2 |	IO21 |
+| D5 |	IO19	 | D3 |	IO17 |
+| D7 |	IO23	| D4 |	IO16 |  
+| D8 |	IO5	| GND |	GND |  
+| 3V3 |	3.3V	| 5V |	VCC |
 
 In the table above, the IO numbers correspond to the GPIO numbers. As you can see, there are 10 such GPIO lines at your disposal. Most of these lines can be reallocated to different functions. They can be used as serial line (3 serial ports) as I2C ports (2 hardware interfaces) or as SPI ports or mapped to Analogue to Digital (ADC) or Digital to Analog Converters (DAC). During the course, we will see how to reprogram GPIO 36 (SVP) to use the ADC. The CPU has a user programmable LED connected to GPIO 2.
 Accessing the user programmable LED
