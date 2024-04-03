@@ -31,7 +31,7 @@ As you can see, the pins on the triple board are marked, as are the ones on the 
 In the table above, the IO numbers correspond to the GPIO numbers. As you can see, there are 10 such GPIO lines at your disposal. Most of these lines can be reallocated to different functions. They can be used as serial line (3 serial ports) as I2C ports (2 hardware interfaces) or as SPI ports or mapped to Analogue to Digital (ADC) or Digital to Analog Converters (DAC). During the course, we will see how to reprogram GPIO 36 (SVP) to use the ADC. The CPU has a user programmable LED connected to GPIO 2.
 
 ## Accessing the user programmable LED
-In order to understand how to access GPIO line we must look up the MicroPython documentation. Select Quick reference for the ESP32 and search for Pins and GPIO ￼.
+In order to understand how to access GPIO line we must look up the MicroPython documentation. Select Quick reference for the ESP32 and search for [Pins and GPIO](https://docs.micropython.org/en/latest/esp32/quickref.html#pins-and-gpio) ￼.
 
 The schematic diagram of the LED connection looks like this:
 
