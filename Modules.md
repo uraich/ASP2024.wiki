@@ -68,6 +68,8 @@ Once we have the data in a file, we call gnuplot:
     gnuplot
     plot "damped_osc.dat" with lines
 
+![damped oscillator](images/damped_osc_plot.png)
+
 Let's try these Exercises#SecondSession
 
 Thereafter, we will learn how to access hardware in Hardware Access GPIO
