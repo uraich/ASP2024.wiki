@@ -59,3 +59,24 @@ While for the previous exercises as well as for programming the user LED we only
 | Push button front | Push button back |
 |:-----------------:|:----------------:|
 | ![push button front](images/push_button.png) | ![push button back](images/push_button_back.png) |
+
+The circuit diagram for s push button switch connection to the ESP32 GPIO line should look like this:
+
+![switch](images/switch.png)
+
+You can see, however, that there is no (pull-up) resistor on the pushbutton card. In fact, we can connect such a pull-up resistor by program on the ESP32 GPIO line.
+
+Here is a script that reads the state of the pushbutton switch every 100 ms and prints the result:
+
+    from machine import Pin
+    from time import sleep_ms
+
+    pb = Pin(17, Pin.IN, Pin.Pin.PULL_UP)   # set the GPIO line 0 to input and add a pull-up resistor
+    while True:
+        if pb.value() :                    # if we read a high state, the switch is not pressed
+            print("Push button is released")
+        else:
+            print("Push button is pressed")
+        sleep_ms(100)
+
+I think we are ready for another exercise session ExerciseSheets#ThirdSession
