@@ -54,4 +54,8 @@ Instead of the on() and off() functions, you may also use
     led.value(0)         # switches it off
 
 ## Reading a switch
-While for the previous exercises as well as for programming the user LED we only needed the CPU card, the push button is located on a second card (sometimes also called shield). If you look at the backside of the card very, very attentively, you may see that there is a bridge from the D3 pad (GPIO 17) to the middle pad. This means that the push button is connected to GPIO 17 by default. Cutting this bridge and creating a solder bridge from D1 .. D7 to a middle pad allows reconfiguring the push button and use it on a different GPIO line
+While for the previous exercises as well as for programming the user LED we only needed the CPU card, the push button is located on a second card (sometimes also called shield). If you look at the backside of the card very, very attentively, you may see that there is a bridge from the D3 pad (GPIO 17) to the middle pad. This means that the push button is connected to GPIO 17 by default. Cutting this bridge and creating a solder bridge from D1 .. D7 to a middle pad allows re-configuring the push button and use it on a different GPIO line.
+
+| Push button front | Push button back |
+|:-----------------:|:----------------:|
+| ![push button front](push_button.png) | ![push button back](push_button_back.png) |
