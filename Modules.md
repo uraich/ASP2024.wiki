@@ -1,7 +1,7 @@
 # Python Modules and Timing
 Python libraries are arranged as modules, containing a number of functions and/or classes. These modules must be imported before being used. You can either import the complete module, or you can import individual functions or classes to be used.
 
-As an example, let's study the time module. In MicrroPython the module is called utime (for micro-time) and it contains functions allowing us to delay execution for a certain amount of time.
+As an example, let's study the time module. In MicroPython the module is called utime (for micro-time) and it contains functions allowing us to delay execution for a certain amount of time.
 
 * sleep(t) sets the program to sleep for t seconds
 * sleep_ms(t) sets the program to sleep for t ms
