@@ -13,7 +13,7 @@ The base board and the back of the CPU card look like this (the pins on the ESP3
 
 | The triple base board	| The back of the ESP32 CPU board |
 |:---------------------:|:-------------------------------:|
-
+| ![triple base](images/tripleBase.png) | 
 As you can see, the pins on the triple board are marked, as are the ones on the ESP32 COU board. Please note that the pins on the CPU card are mirrored.
 
 | Left Column on triple base |  Left Column on CPU board (GPIO) | Right Column on triple base | Right Column on CPU board (GPIO) |
