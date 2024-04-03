@@ -79,4 +79,4 @@ Here is a script that reads the state of the pushbutton switch every 100 ms and 
             print("Push button is pressed")
         sleep_ms(100)
 
-I think we are ready for another exercise session ExerciseSheets#ThirdSession
+I think we are ready for another exercise session [on GPIO programming](Exercises#exercises-on-the-user-led-on-the-cpu-card)
