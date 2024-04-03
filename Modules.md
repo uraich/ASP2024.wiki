@@ -70,6 +70,6 @@ Once we have the data in a file, we call gnuplot:
 
 ![damped oscillator](images/damped_osc_plot.png)
 
-Let's try these Exercises#SecondSession
+Let's try these Exercises#micropython-modules
 
 Thereafter, we will learn how to access hardware in Hardware Access GPIO
