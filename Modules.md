@@ -5,6 +5,7 @@ As an example, let's study the time module. In MicroPython the module is called 
 
 * sleep(t) sets the program to sleep for t seconds
 * sleep_ms(t) sets the program to sleep for t ms
+
 If, in our program which prints "Hello World!" we want to have the text printed only every second we could program this as follows:
 
     import utime             # import time would work as well
