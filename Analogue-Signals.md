@@ -18,7 +18,7 @@ Use the male/female Dupont wires to make the connections.
 
 ![slider connections](images/slider_conn.png)
 
-You find a description of the MicroPython driver in the doc￼ again. The ADC works for a range of 0..1V only while the potentiometer produces signal levels of 0..3.3V. A signal attenuator allows adapting the ranges. It must be set to ADC.ATTN_11DB for our 0..3.3V slider.
+You find a description of the MicroPython driver in the [MicroPython doc](https://docs.micropython.org/en/latest/esp32/quickref.html#adc-analog-to-digital-conversion) again. The ADC works for a range of 0..1V only while the potentiometer produces signal levels of 0..3.3V. A signal attenuator allows adapting the ranges. It must be set to ADC.ATTN_11DB for our 0..3.3V slider.
 
     from machine import ADC,Pin
     from time import sleep_ms
