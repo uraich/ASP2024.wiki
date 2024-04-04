@@ -19,3 +19,16 @@ The LED ring mounted onto the prototype board looks like this:
 |:---------------------------:|:--------------------------:|
 | ![proto led ring front](images/led_ring_front_small.png) | ![LED ring back](images/led_ring_back_small.png) |
 
+The board is jumpered to use D0 or GPIO 26 for its communication with the ESP32. All the NeoPixel driver needs to know is the number of LEDs there are in the ring and which GPIO line to use for communication. The red green and blue color components are given as 8 bit values and can therefore range from 0 (off) to 255 (maximum brightness),
+Be careful: The WS2812B is extremely bright, and you may even damage your eyes when looking straight into the LED, set to maximum brightness. I therefore recommend not to set brightness values higher than 32.
+
+    from machine import Pin
+    from neopixel import NeoPixel
+
+    NO_OF_LEDS = 7
+    pin = Pin(26,Pin.OUT)         # GPIO 26 is used for communication with the WS2812B
+    ws2812b = NeoPixel(pin,NO_OF_LEDS)
+    ws2812b[0] = (32,0,0)         # Only the red color component is set. The LED number zero will light up in red
+    ws2812b.write()               # write the color to the LED 0
+
+First, do the exercises on[NeoPixels](Exercises#exercise-on-analogue-signals-and the neopixel), then we will continue the workshop with a small project
