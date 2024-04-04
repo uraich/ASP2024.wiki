@@ -7,6 +7,7 @@
 * [Analogue Signals] [analogueSignals]
 * [The NeoPixel] [neopixel]
 * [Slider and NeoPixel Project] [neopixelProject]
+* [The I2C Bus] [i2c]
 * [Exercise Sheet] [exerciseSheet]
 
 [home]: https://github.com/uraich/ASP2024/wiki
@@ -17,4 +18,5 @@
 [analogueSignals]: https://github.com/uraich/ASP2024/wiki/Analogue-Signals
 [neopixel]: https://github.com/uraich/ASP2024/wiki/NeoPixel
 [neopixelProject]: https://github.com/uraich/ASP2024/wiki/Slider-and-NeoPixel-Project
+[i2c]: https://github.com/uraich/ASP2024/wiki/the-i2c-bus
 [exerciseSheet]: https://github.com/uraich/ASP2024/wiki/Exercises
