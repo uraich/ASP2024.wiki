@@ -30,7 +30,7 @@ Here we see that three slaves are connected:
 * 0x68: DS3231 RTC
 * 0x27: PCF8574 remote 8-bit I/O expander
 
-## Hardware connections
+## I2C Hardware connections
 These are the connections needed to make I2C modules work. You can connect several modules onto the same SCL and SDA lines:
 |   I2C slave  |  ESP32 GPIO |
 |:------------:|:-----------:|
