@@ -142,7 +142,7 @@ The LED ring consists of 7 WS2812B addressable and cascadable LEDs. Each rgb LED
 
 * Write a program trying to find out to which physical LED an LED number corresponds to. Where on the LED ring is LED0, LED1 ...? Do this by lighting the LEDs one by one with only the red color component switched on. The green and blue are set to zero.
 
-* Create a mapping table _pixelMap_ such that pixelMap[0] points to the top LED, pixelMap[1] points to the first LED to the right, the following LEDs are addressed in clockwise order and pixelMap[6] points to the central LED.
+* Create a mapping table _pixelMap_ such that pixelMap[0] points to the top LED, pixelMap[1] points to the first LED to the right, the following LEDs are addressed in clockwise order and pixelMap[6] points to the central LED. *
 
     pixelMap = [0,5,4,3,2,1,6] # pixelMap[0] points to the physical LED with address 0
                                # pixelMap[1] points to the physical LED with address 5 ...
