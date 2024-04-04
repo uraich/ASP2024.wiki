@@ -67,7 +67,7 @@ It is however easily possible to put an OLED with 128x64 pixels onto a prototype
 | ![oled 128x64](images/oled_front.png) | ![oled proto front](images/oled_proto_front.png) | ![oled proto back](images/oled_proto_back.png) |
 
 ## Stepping Motor
-Many experiments require movement, which is accomplished with electric motors. Depending on the application different types of motors are employed:
+Many experiments require movement, which is accomplished with electric motors. Depending on the application, different types of motors are employed:
 * DC motors, for continuous movement 
 * Servo motors for movement to a predefined angle
 * Stepping motors for movement to a precise position
