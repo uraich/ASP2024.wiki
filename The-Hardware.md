@@ -71,7 +71,9 @@ Many experiments require movement, which is accomplished with electric motors. D
 * DC motors, for continuous movement 
 * Servo motors for movement to a predefined angle
 * Stepping motors for movement to a precise position
+
 For the micro-controller kit we acquired a cheap stepping motor with its driver card, that can be easily controlled from the ESP32. It is not very powerful but the programming needed to make a stepping motor move, can be demonstrated. Stepping motors have different modes of movement:
+
 * single phase
 * double phase
 * half step
