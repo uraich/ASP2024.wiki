@@ -31,4 +31,4 @@ Be careful: The WS2812B is extremely bright, and you may even damage your eyes w
     ws2812b[0] = (32,0,0)         # Only the red color component is set. The LED number zero will light up in red
     ws2812b.write()               # write the color to the LED 0
 
-First, do the exercises on [NeoPixels](Exercises#exercise-on-analogue-signals-and the neopixel), then we will continue the workshop with a small project
+First, do the exercises on [the NeoPixel](Exercises#controlling-the-rgb-led-ring), then we will continue the workshop with a small project
