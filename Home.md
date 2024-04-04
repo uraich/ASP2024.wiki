@@ -33,5 +33,5 @@ The problem: How do we use such a system?
 
 ... and this is what these pages are all about.
 
-The course, or let's call it _**workshop**_, consists of some minimal lectures and a maximum number of hands-on exercises. You will get exercise sheets and the solutions will also be available to you for download. This will allow you to compare my version to yours.
+The course, or let's call it _**workshop**_, consists of some minimal lectures and a maximum number of hands-on exercises. You will get exercise sheets and the solutions will also be available to you for download. This will allow you to compare your version to mine.
 
