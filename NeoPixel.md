@@ -12,7 +12,7 @@ This is how the board looks like:
 |:---------------------------:|:--------------------------:|
 | ![led ring front](images/lolin_led_ring_front.png) | ![LED ring back](images/lolin_ledRingBack.png) |
 
-Unfortunately LoLin has phased out the LED ring and it cannot be purchased any longer. However, a similar LED ring is available without the WeMos D1 bus interface. This board can be mounted onto a prototype board to produce a board similar to the LoLin one. Unfortunately the addressing of the LEDs is different. The LoLin board addresses its LEDs in clock-wise order, while the other LED ring does this in anti-clockwise order. It is however not difficult to circumvent the problem with the use of a [mapping table](Exercise#a-mapping-table).
+Unfortunately LoLin has phased out the LED ring and it cannot be purchased any longer. However, a similar LED ring is available without the WeMos D1 bus interface. This board can be mounted onto a prototype board to produce a board similar to the LoLin one. Unfortunately the addressing of the LEDs is different. The LoLin board addresses its LEDs in clock-wise order, while the other LED ring does this in anti-clockwise order. It is however not difficult to circumvent the problem with the use of a [mapping table](Exercises#a-mapping-table).
 
 The LED ring mounted onto the prototype board looks like this:
 | Proto RGB LED shield, front | Proto RGB LED shield, back |
