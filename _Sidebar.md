@@ -4,7 +4,7 @@
 * [Basic Python] [basicPython]
 * [Python Modules] [modules]
 * [GPIO lines] [gpio]
-* [Analogue Signals] [analogue]
+* [Analogue Signals] [analogueSignals]
 * [The NeoPixel] [neopixel]
 * [Slider and NeoPixel Project] [neopixelProject]
 * [Exercise Sheet] [exerciseSheet]
@@ -14,7 +14,7 @@
 [basicPython]: https://github.com/uraich/ASP2024/wiki/Basic-Python
 [modules]: https://github.com/uraich/ASP2024/wiki/Modules
 [gpio]: https://github.com/uraich/ASP2024/wiki/GPIO
-[analogue]: https://github.com/uraich/ASP2024/wiki/Analogue-Signals
+[analogueSignals]: https://github.com/uraich/ASP2024/wiki/Analogue-Signals
 [neopixel]: https://github.com/uraich/ASP2024/wiki/NeoPixel
 [neopixelProject]: https://github.com/uraich/ASP2024/wiki/Slider-and-NeoPixel-Project
 [exerciseSheet]: https://github.com/uraich/ASP2024/wiki/Exercises
