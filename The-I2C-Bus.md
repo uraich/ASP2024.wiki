@@ -18,26 +18,15 @@ A few comments on this diagram: We see that the first data byte contains an I2C 
 If we want to write a register on an I2C slave, then first the I2C address of the slave will be written (with the R/W bit low, indicating a write cycle), then the register address within the slave is transmitted and finally the data to be written to that address.
  
 For more details about the I2C protocol as it is used within our I2C slave modules have a look at the [SHT30 data sheet](https://www.farnell.com/datasheets/2000035.pdf), the [BMP180 data sheet](https://cdn-shop.adafruit.com/datasheets/BST-BMP180-DS000-09.pdf) and the [SSD1306 data sheet](https://cdn-shop.adafruit.com/datasheets/SSD1306.pdf).
-## The Wire library
-The Arduino SDK provides [the wire library](https://www.arduino.cc/reference/en/language/functions/communication/wire/) of functions allowing to access I2C slave modules.
-In fact, for our exercises we do not really need to understand all the details of the I2C bus, since these are hidden in libraries built around the wire library (LiquidCrystal_I2C for the LCD display and RTClib for the DS1307 RTC). For an understanding of the inner workings of these libraries however, we must know how I2C works. There is also a small program supplied to the workshop (i2cScan.ino), which checks for the I2C devices connected to the bus. This can come handy to discover cabling problems and this program uses the wire library directly.
-You can also access the DS3231 without using RTClib, in which case knowledge of I2C and the wire library is needed.
-
- The most important functions are:
-* WIRE.begin(): Initializes the I2C bus.
-* WIRE.startTransmission(i2c_address): creates an I2C start condition and sends the slave address
-* WIRE.endTransmission(): creates the stop condition
-* WIRE.write(data) or WIRE.write(string) or WIRE.write(data,data_length): sends data
-* WIRE.requestFrom(i2c_address, noOfData): requests to read a set of data
-* WIRE.available(): check if data are available
-* WIRE.read(): read a data byte
+## The MicroPython I2C module
+The ESP32 has hardware interfaces for 2 I2C busses with identifiers 0 and 1. I2C bus 1 is reserved for user programming. MicroPython provides an I2C class which is described [here](https://docs.micropython.org/en/latest/esp32/quickref.html#software-i2c-bus).
 
 ## I2C scan 
 Having a look at the protocol diagram, we can see that the master sends a slave address, and the ACK bit is pulled down by the slave, once it sees its address. This can be used to find out which slave is connected to the bus.
 
 ![I2CScan](images/i2cscan.png)
 
-Here we see that two slaves are connected:
+Here we see that three slaves are connected:
 * 0x68: DS3231 RTC
 * 0x27: PCF8574 remote 8-bit I/O expander
 
