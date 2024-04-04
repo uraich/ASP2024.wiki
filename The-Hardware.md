@@ -45,7 +45,7 @@ Finally we used an LoLin rgb (red, green, blue) LED ring with 7 addressable LEDs
 
 ## The extended Micro-controller lab
 ### The new LED ring
-Unfortunately the LoLin RGB LED shield is not available any longer and our kits cannot be stocked up with this module. It is however possible to create a similar module using an LED ring together with a WeMos D1 mini prototype board. This is quite a bit of work and the LED addressing is different. The LoLin board addresses its LEDs in a clock-wise manner while the LED ring does this counter-clock-wise. With a mapping table, this problem can easily be resolved and the two versions will react the same way.
+Unfortunately the LoLin RGB LED shield is no longer available and our kits cannot be stocked up with this module. It is however possible to create a similar module, using an LED ring together with a WeMos D1 mini prototype board. This is quite a bit of work and the LED addressing is different. The LoLin board addresses its LEDs in a clock-wise manner while the LED ring does this counter-clock-wise. With a [mapping table](Exercises#a-mapping-table), this problem can easily be resolved and the two versions will react the same way.
 | front view of the LED ring prototype board| back view of the LED ring prototype board |
 |:-----------------------------------------:|:-----------------------------------------:|
 | ![led ring prototype board](images/led_ring_front_small.png) | ![led ring prototype back side](images/led_ring_back_small.png) |
