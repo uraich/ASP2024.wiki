@@ -143,10 +143,15 @@ The LED ring consists of 7 WS2812B addressable and cascadable LEDs. Each rgb LED
 * Write a program trying to find out to which physical LED an LED number corresponds to. Where on the LED ring is LED0, LED1 ...? Do this by lighting the LEDs one by one with only the red color component switched on. The green and blue are set to zero.
 
 ### A mapping table
-Create a mapping table _pixelMap_ such that pixelMap[0] points to the top LED, pixelMap[1] points to the first LED to the right, the following LEDs are addressed in clockwise order and pixelMap[6] points to the central LED. *
+Create a mapping table _pixelMap_ such that pixelMap[0] points to the top LED, pixelMap[1] points to the first LED to the right, the following LEDs are addressed in clockwise order and pixelMap[6] points to the central LED.
 
-    pixelMap = [0,5,4,3,2,1,6] # pixelMap[0] points to the physical LED with address 0
-                               # pixelMap[1] points to the physical LED with address 5 ...
+    from neopixel import NeoPixel
+    neopixel = NeoPixel(Pin(26),7)     # ws2812 neopixel is connected to GPIO 26 and has 7 LEDs
+    pixelMap = [0,5,4,3,2,1,6]         # pixelMap[0] points to the physical LED with address 0
+                                       # pixelMap[1] points to the physical LED with address 5 ...
+    neopixel(pixelMap[0]) = (0x1f,0,0) # set top LED to red
+
+Of course the mapping table for the LED ring on the prototype board is going to be different from the one for the original LoLin shield. Passing through the table however will fix the problem of different LED addressing of the two boards.
 
 * Then change the color and use the mapping to light the LEDs in clockwise order with the top LED first and the center LED last. Try all color combinations (31,0,0), (0,31,0), (0,0,31) but also (31,31,0), (31,0,31) ... Which colors do you get?
 
