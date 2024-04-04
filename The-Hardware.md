@@ -45,7 +45,7 @@ Finally we used an LoLin rgb (red, green, blue) LED ring with 7 addressable LEDs
 
 ## The extended Micro-controller lab
 ### The new LED ring
-Unfortunately the LoLin RGB LED shield is not available any longer and our kits cannot be stocked up with this module. It is however possible to create a similar module using an LED ring together with a WeMos D1 mini prototype board. This is quite a bit of work and the LED addressing is different. The LoLin board addresses its LEDs in a clock-wise manner while the LED ring does this counter-clock-wise. With a mapping table, this problem can easily be resolved and the two versions will react the same way.
+Unfortunately the LoLin RGB LED shield is no longer available and our kits cannot be stocked up with this module. It is however possible to create a similar module, using an LED ring together with a WeMos D1 mini prototype board. This is quite a bit of work and the LED addressing is different. The LoLin board addresses its LEDs in a clock-wise manner while the LED ring does this counter-clock-wise. With a [mapping table](Exercises#a-mapping-table), this problem can easily be resolved and the two versions will react the same way.
 | front view of the LED ring prototype board| back view of the LED ring prototype board |
 |:-----------------------------------------:|:-----------------------------------------:|
 | ![led ring prototype board](images/led_ring_front_small.png) | ![led ring prototype back side](images/led_ring_back_small.png) |
@@ -65,3 +65,19 @@ It is however easily possible to put an OLED with 128x64 pixels onto a prototype
 | 128x64 pixel monochrome OLED display | display prototype board (front) | display prototype board (back) |
 |:------------------------------------:|:-------------------------------:|:------------------------------:|
 | ![oled 128x64](images/oled_front.png) | ![oled proto front](images/oled_proto_front.png) | ![oled proto back](images/oled_proto_back.png) |
+
+## Stepping Motor
+Many experiments require movement, which is accomplished with electric motors. Depending on the application, different types of motors are employed:
+* DC motors, for continuous movement 
+* Servo motors for movement to a predefined angle
+* Stepping motors for movement to a precise position
+
+For the micro-controller kit we acquired a cheap stepping motor with its driver card, that can be easily controlled from the ESP32. It is not very powerful but the programming needed to make a stepping motor move, can be demonstrated. Stepping motors have different modes of movement:
+
+* single phase
+* double phase
+* half step
+
+and all of these modes can be programmed with the motor of our kit.
+
+![stepping motor](images/stepping.png)
