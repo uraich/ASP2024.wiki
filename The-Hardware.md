@@ -29,11 +29,11 @@ The photo below shows the base board with the CPU card on the left the push butt
 
 ![mounted_backplane.png](images/mounted_backplane.png)
 
-# The Micro-controller kit used at ASP2022
+## The Micro-controller kit used at ASP2022
 During the 2022 edition of the African School of Physics the "small physics lab" and "IoT workshop" was introduced. During that workshop we only had simulated sensors and actuators.
 A simple push button shield was used to simulate digital input signals.
 
-![switch](images/switch.png)
+![push button](images/push_button.png)
 
 The ESP32 has a 12 bit **A**nalogue to **D**igital **C**onverter (ADC) on chip and we used a 10 k&Omega; linear potentiometer to demonstrate how to read and convert analogue signals.
 
