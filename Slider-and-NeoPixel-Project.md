@@ -20,4 +20,4 @@ We can then attribute a different color to each LED, as the lighting of the LED 
 The top LED (lowest signal level) will therefore have the color blue, while the middle LED (highest signal level) will become white.
 Light the LED with the color corresponding to the signal level.
 
-Here is the exercise description: Exercises#a-small-project
+Here is the exercise description: [a small project.](Exercises#a-small-project)
