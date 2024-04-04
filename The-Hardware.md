@@ -29,3 +29,19 @@ The photo below shows the base board with the CPU card on the left the push butt
 
 ![mounted_backplane.png](images/mounted_backplane.png)
 
+# The Micro-controller kit used at ASP2022
+During the 2022 edition of the African School of Physics the "small physics lab" and "IoT workshop" was introduced. During that workshop we only had simulated sensors and actuators.
+A simple push button shield was used to simulate digital input signals.
+
+![switch](images/switch.png)
+
+The ESP32 has a 12 bit **A**nalogue to **D**igital **C**onverter (ADC) on chip and we used a 10 k&Omega; linear potentiometer to demonstrate how to read and convert analogue signals.
+
+![linear potentiometer](images/slider.png)
+
+Finally we used an LoLin rgb (red, green, blue) LED ring with 7 addressable LEDs.
+
+![LED ring](images/lolin_led_ring_front.png)
+
+## The extended Micro-controller lab
+Unfortunately the LoLin RGB LED shield is not available any longer and our kits cannot be stocked up with this module. It is however possible to create a similar module using an LED ring together with a WeMos D1 mini prototype board. This is quite a bit of work and the LED addressing is different. The LoLin board addresses its LEDs in a clock-wise manner while the LED ring does this counter-clock-wise. With a mapping table, this problem can easily be resolved and the two versions will react the same way.
