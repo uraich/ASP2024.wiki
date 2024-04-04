@@ -65,3 +65,16 @@ It is however easily possible to put an OLED with 128x64 pixels onto a prototype
 | 128x64 pixel monochrome OLED display | display prototype board (front) | display prototype board (back) |
 |:------------------------------------:|:-------------------------------:|:------------------------------:|
 | ![oled 128x64](images/oled_front.png) | ![oled proto front](images/oled_proto_front.png) | ![oled proto back](images/oled_proto_back.png) |
+
+## Stepping Motor
+Many experiments require movement, which is accomplished with electric motors. Depending on the application different types of motors are employed:
+* DC motors, for continuous movement 
+* Servo motors for movement to a predefined angle
+* Stepping motors for movement to a precise position
+For the micro-controller kit we acquired a cheap stepping motor with its driver card, that can be easily controlled from the ESP32. It is not very powerful but the programming needed to make a stepping motor move, can be demonstrated. Stepping motors have different modes of movement:
+* single phase
+* double phase
+* half step
+and all of these modes can be programmed with the motor of our kit.
+
+![stepping motor](images/stepping.png)
