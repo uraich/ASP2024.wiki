@@ -1,7 +1,7 @@
 # The IoT workshop at the African School of Physics
 * [Introduction] [home]
 * [The Hardware] [hardware]
-* [Basic Python] [basic]
+* [Basic Python] [basicPython]
 * [Python Modules] [modules]
 * [GPIO lines] [gpio]
 * [Analogue Signals] [analogue]
@@ -11,7 +11,7 @@
 
 [home]: https://github.com/uraich/ASP2024/wiki
 [hardware]: https://github.com/uraich/ASP2024/wiki/The-Hardware
-[basic]: https://github.com/uraich/ASP2024/wiki/Basic-Python
+[basicPython]: https://github.com/uraich/ASP2024/wiki/Basic-Python
 [modules]: https://github.com/uraich/ASP2024/wiki/Modules
 [gpio]: https://github.com/uraich/ASP2024/wiki/GPIO
 [analogue]: https://github.com/uraich/ASP2024/wiki/Analogue-Signals
