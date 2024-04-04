@@ -31,6 +31,9 @@ Here we see that three slaves are connected:
 * 0x45: SHT30 temperature and relative humidity sensor
 * 0x77: BMP180 barometric pressure sensor
 
+## Hardware connections
+These are the connections needed to make I2C modules work. You can connect several modules onto the same SCL and SDA lines:
+
 |   I2C slave  |  ESP32 GPIO |
 |-------------:|:-----------:|
 |Vcc           | 3.3V        |
