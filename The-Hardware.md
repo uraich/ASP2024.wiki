@@ -60,6 +60,7 @@ For the 2024 edition of the ASP the IoT workshop has been extended and real sens
 Often it is desirable to have a local display to show results without having to transfer data to a remote machine. A cheap monochrome OLED (Organic LED) display is available for the WeMos D1 mini bus but its resolution of 64x48 pixels is a bit too limited.
 
 ![oled 64x48](images/oled_64x48.png)
+
 It is however easily possible to put an OLED with 128x64 pixels onto a prototype board, which I did for this workshop.
 | 128x64 pixel monochrome OLED display | display prototype board (front) | display prototype board (back) |
 |:------------------------------------:|:-------------------------------:|:------------------------------:|
