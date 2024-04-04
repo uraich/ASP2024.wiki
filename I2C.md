@@ -1,7 +1,7 @@
 # The I2C Bus
 ## Introduction
 The I2C bus uses a data line (SDA) and a clock line (SCL) and therefore communicates over a **synchronous** serial bus. 
-The I2C (the Inter Integrated Circuit) protocol was invented by Philips in the early 1980's. Explaining all the details of how I2C works exceeds the scope of these lectures. For more information you may read the [Sparkfun tutorial on I2C](https://learn.sparkfun.com/tutorials/i2c/all).
+The I2C (the Inter Integrated Circuit) protocol was invented by Philips in the early 1980's. Explaining all the details of how I2C works exceeds the scope of these lectures. For more information you may read the [Texas Instruments I2C application note](https://www.ti.com/lit/an/sbaa565/sbaa565.pdf?ts=1712210210119&ref_url=https%253A%252F%252Fwww.google.com%252F).
 I2C is a master-slave protocol, where the master, in our case the ESP32 CPU, initiates the data transfer.
 
 In the hardware kit for the workshop we have three I2C slave devices, all connected to the same SCL and SDA lines.
