@@ -7,7 +7,7 @@
 * [Analogue Signals] [analogue]
 * [The NeoPixel] [neopixel]
 * [Slider and NeoPixel Project] [neopixelProject]
-* [Exercise Sheet] exercises
+* [Exercise Sheet] exerciseSheet
 
 [home]: https://github.com/uraich/ASP2024/wiki
 [hardware]: https://github.com/uraich/ASP2024/wiki/The-Hardware
@@ -17,4 +17,4 @@
 [analogue]: https://github.com/uraich/ASP2024/wiki/Analogue-Signals
 [neopixel]: https://github.com/uraich/ASP2024/wiki/NeoPixel
 [neopixelProject]: https://github.com/uraich/ASP2024/wiki/Slider-and-NeoPixel-Project
-[exercises]: https://github.com/uraich/ASP2024/wiki/Exercises
+[exerciseSheet]: https://github.com/uraich/ASP2024/wiki/Exercises
