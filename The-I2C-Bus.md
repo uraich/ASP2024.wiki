@@ -27,13 +27,11 @@ Having a look at the protocol diagram, we can see that the master sends a slave 
 ![I2CScan](images/i2c_addresses.png)
 
 Here we see that three slaves are connected:
-* 0x68: DS3231 RTC
-* 0x27: PCF8574 remote 8-bit I/O expander
+* 0x3c: SSD1306 controller of OLED display
+* 0x45: SHT30 temperature and relative humidity sensor
+* 0x77: BMP180 barometric pressure sensor
 
-## I2C Hardware connections
-These are the connections needed to make I2C modules work. You can connect several modules onto the same SCL and SDA lines:
-|   I2C slave  |  ESP32 GPIO |
-|:------------:|:-----------:|
+|-------:|:-----------:|
 |Vcc           | 3.3V        |
 |GND           | GND         |
 |SCL           | GPIO 22     |
