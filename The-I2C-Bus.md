@@ -24,7 +24,7 @@ The ESP32 has hardware interfaces for 2 I2C busses with identifiers 0 and 1. I2C
 ## I2C scan 
 Having a look at the protocol diagram, we can see that the master sends a slave address, and the ACK bit is pulled down by the slave, once it sees its address. This can be used to find out which slave is connected to the bus.
 
-![I2CScan](images/i2cscan.png)
+![I2CScan](images/i2c_addresses.png)
 
 Here we see that three slaves are connected:
 * 0x68: DS3231 RTC
