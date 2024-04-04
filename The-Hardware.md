@@ -77,6 +77,7 @@ For the micro-controller kit we acquired a cheap stepping motor with its driver 
 * single phase
 * double phase
 * half step
+
 and all of these modes can be programmed with the motor of our kit.
 
 ![stepping motor](images/stepping.png)
