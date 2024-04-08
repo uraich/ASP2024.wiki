@@ -13,4 +13,6 @@ The rotor has a series of magnets (16 in case of the 28BYJ-48 which we are using
 A north pole followed by a south pole followed by a north pole and so on.
 The motor base has 2*16 teeth which can be polarized as north or south poles depending on the direction of the coil current.
 
+![stepper motor](images/stepping.png)
+
 Here is the data sheet of the [28BYJ-48￼](https://robocraft.ru/files/datasheet/28BYJ-48.pdf)
