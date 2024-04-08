@@ -16,3 +16,7 @@ The motor base has 2*16 teeth which can be polarized as north or south poles dep
 ![stepper motor](images/stepping.png)
 
 Here is the data sheet of the [28BYJ-48](https://robocraft.ru/files/datasheet/28BYJ-48.pdf)
+## The driver card
+The maximum current that a GPIO pin on the Raspberry Pi can deliver is 40 mA, which is insufficient to power the motor coils. In fact it is recommended not to exceed 20 mA. We therefore need a driver circuit (Darlington stage) to amplify this current. In our case we use the [ULN-2803](https://www.sparkfun.com/datasheets/IC/uln2803a.pdf)￼chip. 
+
+The little PCB has 4 LEDs on it to show which of the 2 coils is powered and in which direction. This is very useful to demonstrate which signals are sent to the motor and it illustrates nicely the functioning of the motor.
