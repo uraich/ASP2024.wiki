@@ -15,4 +15,4 @@ The motor base has 2*16 teeth which can be polarized as north or south poles dep
 
 ![stepper motor](images/stepping.png)
 
-Here is the data sheet of the [28BYJ-48￼](https://robocraft.ru/files/datasheet/28BYJ-48.pdf)
+Here is the data sheet of the [28BYJ-48](https://robocraft.ru/files/datasheet/28BYJ-48.pdf)
