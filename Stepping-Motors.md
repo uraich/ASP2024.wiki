@@ -31,9 +31,21 @@ The motor is connected to the driver card through the white connector. The conne
 
 We can see from the connections that when powering the pink line the coil current is flowing in one direction while when powering the orange line it is flowing in the opposite direction.
 
+## Connecting the driver card to the WeMos D1 mini bus
+Here is the connection table for the stepping motor driver card
+
+| Driver Card | WeMos D1 mini bus | GPIO number |
+|:-----------:|:----------------:|:------------:|
+| - (5--12V)  | GND              |              |
+| + (5--12V)  | 5V               |              |
+| IN1         | D8               | 5            |
+| IN2         | D7               | 23           |
+| IN3         | D6               | 19           |
+| IN4         | D5               | 18           |
+ 
 ## Motor movement (single step forward)
 First we power the first coil in such a way that the first tooth has a south pole and the second one a north pole, which
-makes the rotor (whose north magnet is considered) move to the first tooth.
+makes the rotor (whose north magnet is considered, indicated by the red vertical line) move to the first tooth.
 
 Then we switch off the first coil and power the second coil such that the first tooth of the lower row has a south pole.
 This makes the rotor move to this tooth.
