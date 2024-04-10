@@ -75,7 +75,7 @@ Then we create the following signal table, which is a 2-dimensional array of zer
                                  [0,0,1,0],
                                  [0,0,0,1]]
 
-In order to move the motor by 1 cycle, we must send the first value of the first row to coil 1 +, the second one to coil 2 - etc. and do this for each of the 4 rows (4 steps).
+In order to move the motor by 1 cycle, we must send the first value of the first column to coil 1 +, the second one to coil 2 - etc. and do this for each of the 4 columns (4 steps).
 
 If, instead of moving forward (clockwise), you want to move backward (anti-clockwise), all you need to do is to run through the above table backwards, starting from 
 
@@ -109,3 +109,12 @@ This is what we call half step mode and it is a combination of single and double
 | ![step1](images/step1.png) | ![step2](images/doubleStep1.png) | ![step3](images/step2.png) | ![step4](images/doubleStep2.png) |
 |:--------------------------:|:--------------------------------:|:--------------------------:|:------------------------------:|
 | ![step5](images/step3.png) | ![step6](images/doubleStep3.png) | ![step7](images/step4.png) | ![step4](images/doubleStep4.png) |
+
+| driver card signal | coil | step 1 | step 2 | step 3 | step 4 | step 5 | step 6 | step 7 | step 8 |
+|:------------------:|:----:|:------:|:------:|:------:|:------:|:------:|:------:|:------:|:------:|
+| In 1               | coil 1 + | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
+| In 2               | coil 2 - | 0 | 1 | 1 | 1 | 0 | 0 | 0 | 0 |
+| In 3               | coil 1 - | 0 | 0 | 0 | 1 | 1 | 1 | 0 | 0 |
+| In 4               | coil 2 + | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 1 |
+
+Again, apart from the fact that we must now pass through a table of 8 entries instead of 4 the program does not change. If we use the signature of all bits being zero as end of table indicator then no change at all is required.
