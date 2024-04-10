@@ -200,13 +200,10 @@ Here are the features of the class:
 * move(noOfSteps)  # move noOfSteps using the current stepping motor mode (default: single step forward)
 
                    #             stepper.DOUBLE_PHASE_FORWARD clrAll()        # sets all four coil signals to GND
-* stepMode(mode)   # if mode == None: returns the current mode
+* stepMode(mode)   # if mode == None: returns the current mode else: sets the stepping mod to "mode"
 
-&emsp &emsp &emsp; # else: sets the stepping mod to "mode"
-
-                   # mode can be stepper.SINGLE_PHASE_FORWARD
-
-                   #             stepper.SINGLE_PHASE_BACKWARD
+     *mode can be stepper.SINGLE_PHASE_FORWARD
+                  stepper.SINGLE_PHASE_BACKWARD
 
                    #             stepper.DOUBLE_PHASE_FORWARD
 
