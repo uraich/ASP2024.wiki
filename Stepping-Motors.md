@@ -56,3 +56,15 @@ Now we switch on only the second coil with inverse current to make the rotor mov
 
 | ![step1](images/step1.png) | ![step2](images/step2.png) | ![step3](images/step3.png) | ![step4](images/step4.png) |
 |:--------------------------:|:--------------------------:|:--------------------------:|:--------------------------:| 
+
+## Signal table for single phase forward mode
+We have seen in the last section how we have to power the coils to make the stepping motor move by 1 cycle, which is 4 steps in case of _single phase forward_ stepping
+
+How does this translate into a program? We connect the 4 phases (coil 1 forward, coil 2 backward, coil 1 backward, coil 2 forward) to 4 GPIO pins as described in the driver connection table.
+Then we create the following signal table, which is a 2-dimensional array of zeros and ones:
+| driver card signal | coil | step 1 | step 2 | step 3 | step 4 |
+|:------------------:|:-------------:|:------:|:------:|:------:|
+| In 1               | coil 1 + | 1 | 0 | 0 | 0 |
+| In 2               | coil 2 - | 0 | 1 | 0 | 0 |
+| In 3               | coil 1 - | 0 | 0 | 1 | 0 |
+| In 4               | coil 2 + | 0 | 0 | 0 | 1 |
