@@ -209,3 +209,5 @@ Here are the features of the class:
                      #     stepper.HALF_STEP_BACKWARD
     waitAfterSteps(ms__wait) # wait for for ms_wait [ms] after each step (if ms_wait != None). ms_wait must be in the range 2..1000
                              # else return the current ms_wait value
+* Write a program that makes use of the steppingMotor class. Try the different stepping modes and change the movement speed.
+* Write a program to move the stepping motor in single phase forward mode, without passing through the driver. 
