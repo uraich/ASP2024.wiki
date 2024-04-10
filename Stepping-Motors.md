@@ -117,4 +117,4 @@ This is what we call half step mode and it is a combination of single and double
 | In 3               | coil 1 - | 0 | 0 | 0 | 1 | 1 | 1 | 0 | 0 |
 | In 4               | coil 2 + | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 1 |
 
-Again, apart from the fact that we must now pass through a table of 8 entries instead of 4 the program does not change. If we use the signature of all bits being zero as end of table indicator then no change at all is required.
+Again, apart from the fact that we must now pass through a table of 8 entries instead of 4, the program does not change. If we use the signature of all bits being zero as end of table indicator then no change at all is required.
