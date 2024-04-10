@@ -107,4 +107,5 @@ then powering again only one pole of the lower coil it should be possible to mov
 This is what we call half step mode and it is a combination of single and double step forward modes. The torque of the motor is less than in double step forward and the speed is only about half because now we need 8 steps for a full cycle.
 
 | ![step1](images/step1.png) | ![step2](images/doubleStep1.png) | ![step3](images/step2.png) | ![step4](images/doubleStep2.png) |
+|:--------------------------:|:--------------------------------:|:--------------------------:|:------------------------------:|
 | ![step5](images/step3.png) | ![step6](images/doubleStep3.png) | ![step7](images/step4.png) | ![step4](images/doubleStep4.png) |
