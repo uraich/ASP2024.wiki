@@ -99,3 +99,12 @@ Of course our signal table must change correspondingly. The program to send out 
 | In 2               | coil 2 - | 0 | 1 | 1 | 0 |
 | In 3               | coil 1 - | 0 | 0 | 1 | 1 |
 | In 4               | coil 2 + | 1 | 0 | 0 | 1 |
+
+## Half step mode
+An important point to note is that the rotor moves half a step further than in single Step Forward because its north pole is now attracted by the top and the bottom south poles. By first powering only the upper coil, then powering both coils
+then powering again only one pole of the lower coil it should be possible to move the motor by half steps only and by doing so increase its resolution.
+
+This is what we call half step mode and it is a combination of single and double step forward modes. The torque of the motor is less than in double step forward and the speed is only about half because now we need 8 steps for a full cycle.
+
+| ![step1](images/step1.png) | ![step2](images/doubleStep1.png) | ![step3](images/step2.png) | ![step4](images/doubleStep2.png) |
+| ![step5](images/step3.png) | ![step6](images/doubleStep3.png) | ![step7](images/step4.png) | ![step4](images/doubleStep4.png) |
