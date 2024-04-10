@@ -207,4 +207,5 @@ Here are the features of the class:
                      #     stepper.DOUBLE_PHASE_BACKWARD
                      #     stepper.HALF_STEP_FORWARD
                      #     stepper.HALF_STEP_BACKWARD
-    waitAfterSteps(ms__wait) # for for ms_wait [ms] after each step. ms_wait must be in the range 2..1000
+    waitAfterSteps(ms__wait) # wait for for ms_wait [ms] after each step (if ms_wait != None). ms_wait must be in the range 2..1000
+                             # else return the current ms_wait value
