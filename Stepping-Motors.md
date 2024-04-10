@@ -64,7 +64,7 @@ How does this translate into a program? We connect the 4 phases (coil 1 forward,
 Then we create the following signal table, which is a 2-dimensional array of zeros and ones:
 
 | driver card signal | coil | step 1 | step 2 | step 3 | step 4 |
-|:------------------:|:-------------:|:------:|:------:|:------:|
+|:------------------:|:----:|:------:|:------:|:------:|:------:|
 | In 1               | coil 1 + | 1 | 0 | 0 | 0 |
 | In 2               | coil 2 - | 0 | 1 | 0 | 0 |
 | In 3               | coil 1 - | 0 | 0 | 1 | 0 |
