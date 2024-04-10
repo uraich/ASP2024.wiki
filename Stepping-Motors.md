@@ -84,3 +84,16 @@ If, instead of moving forward (clockwise), you want to move backward (anti-clock
 and ending with 
 
     1,0,0,0
+
+## Other modes of operation
+Single step forward (and backward) works fine but we can do better. Up to now we have always powered only one coil at a time. It is however possible to power both coils at the same time. This will draw of course more current but the motor will get a higher torque and can therefore handle bigger loads.
+
+| ![step1](images/doubleStep1.png) | ![step2](images/doubleStep2.png) | ![step3](images/doubleStep3.png) | ![step4](images/doubleStep4.png) |
+|:--------------------------:|:--------------------------:|:--------------------------:|:--------------------------:| 
+
+| driver card signal | coil | step 1 | step 2 | step 3 | step 4 |
+|:------------------:|:----:|:------:|:------:|:------:|:------:|
+| In 1               | coil 1 + | 1 | 1 | 0 | 0 |
+| In 2               | coil 2 - | 0 | 1 | 1 | 0 |
+| In 3               | coil 1 - | 0 | 0 | 1 | 1 |
+| In 4               | coil 2 + | 1 | 0 | 0 | 1 |
