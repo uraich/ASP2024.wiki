@@ -110,8 +110,8 @@ This is what we call half step mode and it is a combination of single and double
 |:--------------------------:|:--------------------------------:|:--------------------------:|:------------------------------:|
 | ![step5](images/step3.png) | ![step6](images/doubleStep3.png) | ![step7](images/step4.png) | ![step4](images/doubleStep4.png) |
 
-| driver card signal | coil | step 1 | step 2 | step 3 | step 4 | step 5 | step 6 | step 7 | step 8 |
-|:------------------:|:----:|:------:|:------:|:------:|:------:|:------:|:------:|:------:|:------:|
+| driver card signal | coil     | step 1 | step 2 | step 3 | step 4 | step 5 | step 6 | step 7 | step 8 |
+|:------------------:|:--------:|:------:|:------:|:------:|:------:|:------:|:------:|:------:|:------:|
 | In 1               | coil 1 + | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
 | In 2               | coil 2 - | 0 | 1 | 1 | 1 | 0 | 0 | 0 | 0 |
 | In 3               | coil 1 - | 0 | 0 | 0 | 1 | 1 | 1 | 0 | 0 |
