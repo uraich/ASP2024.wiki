@@ -118,12 +118,4 @@ This is what we call half step mode and it is a combination of single and double
 | In 4               | coil 2 + | 0      | 0      | 0      | 0      | 0      | 1      | 1      | 1      |
 
 
-| driver card signal | coil | step 1 | step 2 | step 3 | step 4 | step 5 | step 6 | step 7 | step 8 |
-|:------------------:|:----:|:------:|:------:|:------:|:------:|:------:|:------:|:------:|:------:|
-| In 1               | coil 1 + | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
-| In 2               | coil 2 - | 0 | 1 | 1 | 0 |
-| In 3               | coil 1 - | 0 | 0 | 1 | 1 |
-| In 4               | coil 2 + | 1 | 0 | 0 | 1 |
-
-
 Again, apart from the fact that we must now pass through a table of 8 entries instead of 4, the program does not change. If we use the signature of all bits being zero as end of table indicator then no change at all is required.
