@@ -201,8 +201,7 @@ Here are the features of the class:
 
                    #             stepper.DOUBLE_PHASE_FORWARD clrAll()        # sets all four coil signals to GND
 * stepMode(mode)   # if mode == None: returns the current mode
-
-                   # else: sets the stepping mod to "mode"
+&emsp; &esmp;# else: sets the stepping mod to "mode"
 
                    # mode can be stepper.SINGLE_PHASE_FORWARD
 
