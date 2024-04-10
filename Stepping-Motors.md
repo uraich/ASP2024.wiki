@@ -16,6 +16,9 @@ The motor base has 2*16 teeth which can be polarized as north or south poles dep
 ![stepper motor](images/stepping.png)
 
 Here is the data sheet of the [28BYJ-48](https://robocraft.ru/files/datasheet/28BYJ-48.pdf)
+
+The motor would take 36 steps for a full 360° turn but an associated gear box multiplies the number of steps by 64. A full 360° turn therefore takes 64*32 = 2048 steps.
+
 ## The driver card
 The maximum current that a GPIO pin on the Raspberry Pi can deliver is 40 mA, which is insufficient to power the motor coils. In fact it is recommended not to exceed 20 mA. We therefore need a driver circuit (Darlington stage) to amplify this current. In our case we use the 
 [ULN-2803](https://www.sparkfun.com/datasheets/IC/uln2803a.pdf) chip. 
