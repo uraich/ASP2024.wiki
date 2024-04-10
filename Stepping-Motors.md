@@ -27,6 +27,6 @@ The little driver PCB has 4  on it to show which of the 2 coils is powered and i
 ## Connecting the driver card to the motor
 The motor is connected to the driver card through the white connector. The connections are shown on the diagram below.
 
-![motor connections](images/stepping_connections.png)
+![motor connections](images/stepper_connections.png)
 
 We can see from the connections that when powering the pink line the coil current is flowing in one direction while when powering the orange line it is flowing in the opposite direction.
