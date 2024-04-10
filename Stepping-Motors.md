@@ -20,6 +20,13 @@ Here is the data sheet of the [28BYJ-48](https://robocraft.ru/files/datasheet/28
 The maximum current that a GPIO pin on the Raspberry Pi can deliver is 40 mA, which is insufficient to power the motor coils. In fact it is recommended not to exceed 20 mA. We therefore need a driver circuit (Darlington stage) to amplify this current. In our case we use the 
 [ULN-2803](https://www.sparkfun.com/datasheets/IC/uln2803a.pdf) chip. 
 
-The little driver PCB has 4 LEDs on it to show which of the 2 coils is powered and in which direction. This is very useful to demonstrate which signals are sent to the motor and it illustrates nicely the functioning of the motor.
+The little driver PCB has 4  on it to show which of the 2 coils is powered and in which direction. This is very useful to demonstrate which signals are sent to the motor and it illustrates nicely the functioning of the motor.
 
 ![driver](images/stepping_controller.png)
+
+## Connecting the driver card to the motor
+The motor is connected to the driver card through the white connector. The connections are shown on the diagram below.
+
+![motor connections](images/stepping_connections.png)
+
+We can see from the connections that when powering the pink line the coil current is flowing in one direction while when powering the orange line it is flowing in the opposite direction.
