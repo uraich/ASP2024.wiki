@@ -62,6 +62,7 @@ We have seen in the last section how we have to power the coils to make the step
 
 How does this translate into a program? We connect the 4 phases (coil 1 forward, coil 2 backward, coil 1 backward, coil 2 forward) to 4 GPIO pins as described in the driver connection table.
 Then we create the following signal table, which is a 2-dimensional array of zeros and ones:
+
 | driver card signal | coil | step 1 | step 2 | step 3 | step 4 |
 |:------------------:|:-------------:|:------:|:------:|:------:|
 | In 1               | coil 1 + | 1 | 0 | 0 | 0 |
