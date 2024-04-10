@@ -91,6 +91,8 @@ Single step forward (and backward) works fine but we can do better. Up to now we
 | ![step1](images/doubleStep1.png) | ![step2](images/doubleStep2.png) | ![step3](images/doubleStep3.png) | ![step4](images/doubleStep4.png) |
 |:--------------------------:|:--------------------------:|:--------------------------:|:--------------------------:| 
 
+Of course our signal table must change correspondingly. The program to send out the signals for one full cycle can stay the same however.
+
 | driver card signal | coil | step 1 | step 2 | step 3 | step 4 |
 |:------------------:|:----:|:------:|:------:|:------:|:------:|
 | In 1               | coil 1 + | 1 | 1 | 0 | 0 |
