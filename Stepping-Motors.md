@@ -74,3 +74,10 @@ Then we create the following signal table, which is a 2-dimensional array of zer
                                  [0,1,0,0],
                                  [0,0,1,0],
                                  [0,0,0,1]]
+
+In order to move the motor by 1 cycle, we must send the first value of the first row to coil 1 +, the second one to coil 2 - etc. and do this for each of the 4 rows (4 steps).
+
+If, instead of moving forward (clockwise), you want to move backward (anti-clockwise), all you need to do is to run through the above table backwards, starting from 
+    0,0,0,1
+and ending with 
+    1,0,0,0
