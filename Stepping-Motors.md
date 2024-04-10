@@ -112,7 +112,7 @@ This is what we call half step mode and it is a combination of single and double
 
 | driver card signal | coil     | step 1 | step 2 | step 3 | step 4 | step 5 | step 6 | step 7 | step 8 |
 |:------------------:|:--------:|:------:|:------:|:------:|:------:|:------:|:------:|:------:|:------:|
-| In 1               | coil 1 + | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
+| In 1               | coil 1 + | 1      | 1      | 0      | 0      | 0      | 0      | 0      | 1      |
 | In 2               | coil 2 - | 0 | 1 | 1 | 1 | 0 | 0 | 0 | 0 |
 | In 3               | coil 1 - | 0 | 0 | 0 | 1 | 1 | 1 | 0 | 0 |
 | In 4               | coil 2 + | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 1 |
