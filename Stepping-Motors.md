@@ -71,6 +71,6 @@ Then we create the following signal table, which is a 2-dimensional array of zer
 | In 4               | coil 2 + | 0 | 0 | 0 | 1 |
 
     singlePhaseForwardSequence= [[1,0,0,0],
-                                      [0,1,0,0],
-                                      [0,0,1,0],
-                                      [0,0,0,1]]
+                                 [0,1,0,0],
+                                 [0,0,1,0],
+                                 [0,0,0,1]]
