@@ -1,6 +1,6 @@
 # Creating a simple weather station
 ## Introduction
-In out kit we have 2 real sensors:
+In our kit we have 2 real sensors:
 * The SHT30 measuring air temperature and relative humidity
 * The BMP180 measuring barometric pressure and air temperature
 In addition we have 
