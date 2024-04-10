@@ -201,5 +201,10 @@ Here are the features of the class:
     clrAll()         # sets all four coil signals to GND
     stepMode(mode)   # if mode == None: returns the current mode else: sets the stepping mod to "mode"
                      # mode can be:
-                     # stepper.SINGLE_PHASE_FORWARD
+                     #     stepper.SINGLE_PHASE_FORWARD
+                     #     stepper.SINGLE_PHASE_BACKWARD
+                     #     stepper.DOUBLE_PHASE_FORWARD
+                     #     stepper.DOUBLE_PHASE_BACKWARD
+                     #     stepper.HALF_STEP_FORWARD
+                     #     stepper.HALF_STEP_BACKWARD
     waitAfterSteps(ms__wait) # for for ms_wait [ms] after each step. ms_wait must be in the range 2..1000
