@@ -186,3 +186,6 @@ Here is the color sequence:
 | 0 |	white |
 	 
 When lighting the LED, use the color from the color table.
+
+## Exercise on the stepping motor
+Before starting the programming the stepper motor driver card must be connected to the WeMos D1 mini bus. Please make the connection as described in the table [connection table](Stepping-Motors#connecting-the-driver-card-to-the-wemos-d1-mini-bus)
