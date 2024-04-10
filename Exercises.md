@@ -200,4 +200,6 @@ Here are the features of the class:
     move(noOfSteps)  # move noOfSteps using the current stepping motor mode (default: single step forward)
     clrAll()         # sets all four coil signals to GND
     stepMode(mode)   # if mode == None: returns the current mode else: sets the stepping mod to "mode"
+                     # mode can be:
+                     # stepper.SINGLE_PHASE_FORWARD
     waitAfterSteps(ms__wait) # for for ms_wait [ms] after each step. ms_wait must be in the range 2..1000
