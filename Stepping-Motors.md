@@ -30,3 +30,17 @@ The motor is connected to the driver card through the white connector. The conne
 ![motor connections](images/stepper_connections.png)
 
 We can see from the connections that when powering the pink line the coil current is flowing in one direction while when powering the orange line it is flowing in the opposite direction.
+
+## Motor movement (single step forward)
+First we power the first coil in such a way that the first tooth has a south pole and the second one a north pole, which
+makes the rotor (whose north magnet is considered) move to the first tooth.
+
+Then we switch off the first coil and power the second coil such that the first tooth of the lower row has a south pole.
+This makes the rotor move to this tooth.
+
+Now we switch off the second coil and switch the first one on again, however this time with reverse current. The second tooth of the upper row now has the south pole (the poles are inverted with respect to the first step).
+
+Now we switch on only the second coil with inverse current to make the rotor move to the forth tooth. From now on the whole cycle repeats.
+
+| ![step1](images/step1.png) | ![step2](images/step2.png) | ![step3](images/step3.png) | ![step4](images/step4.png) |
+|:--------------------------:|:--------------------------:|:--------------------------:|:--------------------------:| 
