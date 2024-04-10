@@ -188,4 +188,23 @@ Here is the color sequence:
 When lighting the LED, use the color from the color table.
 
 ## Exercise on the stepping motor
-Before starting the programming the stepper motor driver card must be connected to the WeMos D1 mini bus. Please make the connection as described in the table [connection table](Stepping-Motors#connecting-the-driver-card-to-the-wemos-d1-mini-bus)
+Before starting the programming the stepper motor driver card must be connected to the WeMos D1 mini bus. Please make the connection as described in the [connection table](Stepping-Motors#connecting-the-driver-card-to-the-wemos-d1-mini-bus). Please double check the connections before powering the micro-controller.
+
+A stepping motor driver is implemented as a Python class and is already available in the MicroPython firmware. The module name is _stepper_, the class name is _steppingMotor_. You can therefore create an object of the steppingMotor class with the following code:
+
+    from stepper import steppingMotor
+    stepper = steppingMotor()           # this creates an object of class steppingMotor named stepper
+
+Here are the features of the class:
+### Methods:
+* move(noOfSteps) # move noOfSteps using the current stepping motor mode (default: single step forward)
+*                  #             stepper.DOUBLE_PHASE_FORWARD clrAll()        # sets all four coil signals to GND
+* stepMode(mode)  # if mode == None: returns the current mode
+                  # else: sets the stepping mod to "mode"
+                  # mode can be stepper.SINGLE_PHASE_FORWARD
+                  #             stepper.SINGLE_PHASE_BACKWARD
+                  #             stepper.DOUBLE_PHASE_FORWARD
+                  #             stepper.DOUBLE_PHASE_BACKWARD
+                  #             stepper.HALF_STEP_FORWARD
+                  #             stepper.HALF_STEP_BACKWARD
+* waitAfterSteps(ms__wait) # for for ms_wait [ms] after each step. ms_wait must be in the range 2..1000
