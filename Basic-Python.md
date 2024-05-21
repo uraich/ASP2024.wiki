@@ -1,6 +1,6 @@
 # First Python programs
 ## Introduction
-It is not possible to go through Python programming in just an hour. We will therefore learn only those features that are absolutely needed for the exercises. If you want to know a bit more, please go through [Python tutorial](https://www.learnpython.org/). It is worth the effort!
+It is not possible to go through Python programming in just an hour. We will therefore learn only those features that are absolutely needed for the exercises. If you want to know a bit more, please go through the [Python tutorial](https://www.learnpython.org/). It is worth the effort!
 
 ## Assignments and some simple arithmetic
     a=b+c 
