@@ -62,7 +62,7 @@ Import the sin function and the value of pi from the math module
 
     from math import sin,pi
 
-Remember that the sin function takes its values in units of radians. The angle values for a complete sin period will range 0 .. 2*pi. Print the angles and the sin values for a full sin period using 30 equidistant angle values. (x and sin(x)).
+Remember that the sin function takes its values in units of radians. The angle values for a complete sin period will range 0 .. 2*pi. Print the angles and the sin values for a full sin period using 36 equidistant angle values. (x and sin(x)).
 
 Creating and using your own function
 Create a sin_deg function which takes angles in units of degrees instead of radians. Print the angles and the sin values for 36 equidistant angle values.
