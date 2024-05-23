@@ -26,6 +26,7 @@ At the 2024 edition the workshop has been extended and we added real sensors, a 
 * BMP180 temperature and barometric pressure sensor
 * SSD1306 monochrome OLED display with a resultion of 128x64 pixels
 * stepping motor with driver
+
 The cost of a complete 2022 set as described above is ~ 13 US\$, shipping and VAT included. You can easily use the devices for 5 years, which will bring down the price per student and year to 3 US\$. The sensors and actuators we added for the 2024 ASP edition add another ~
  12 US\$ to the cost. For a full school or university course you would add more sensors (e.g. magnetic field sensors, air quality sensors,  light sensors, ultrasonic distance sensor, movement sensors ...) as well as real actuators like relays, motors ... which may bring up the cost to ~ 50 US\$. Distributed over 5 years, this comes down to 10 US $ per student and year, which is still very reasonable.
 
