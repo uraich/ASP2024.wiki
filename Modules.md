@@ -11,7 +11,7 @@ If, in our program which prints "Hello World!" we want to have the text printed 
     import utime             # import time would work as well
     for i in range(5):
         print("Hello World")
-        utime.sleep(1)       # delay execution be 1 s, utime.sleep_ms(1000) would do the same. sleep_ms is not available in CPython
+        utime.sleep(1)       # delay execution by 1 s, utime.sleep_ms(1000) would do the same. sleep_ms is not available in CPython
 
 The other option is to import just the function to be used:
 
