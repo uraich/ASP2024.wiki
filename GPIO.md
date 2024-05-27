@@ -71,7 +71,7 @@ Here is a script that reads the state of the pushbutton switch every 100 ms and 
     from machine import Pin
     from time import sleep_ms
 
-    pb = Pin(17, Pin.IN, Pin.Pin.PULL_UP)   # set the GPIO line 0 to input and add a pull-up resistor
+    pb = Pin(17, Pin.IN, Pin.Pin.PULL_UP)   # set the GPIO line 17 to input and add a pull-up resistor
     while True:
         if pb.value() :                    # if we read a high state, the switch is not pressed
             print("Push button is released")
