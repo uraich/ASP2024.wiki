@@ -60,7 +60,7 @@ While for the previous exercises as well as for programming the user LED we only
 |:-----------------:|:----------------:|
 | ![push button front](images/push_button.png) | ![push button back](images/push_button_back.png) |
 
-The circuit diagram for s push button switch connection to the ESP32 GPIO line should look like this:
+The circuit diagram for the push button switch connection to the ESP32 GPIO line should look like this:
 
 ![switch](images/switch.png)
 
