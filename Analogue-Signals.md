@@ -23,7 +23,7 @@ You find a description of the MicroPython driver in the [MicroPython doc](https:
     from machine import ADC,Pin
     from time import sleep_ms
 
-    slider = ADC(Pin(36, atten=ADC.ATTN_11DB)  # utilisez l'ADC sur GPIO 36 et réglez l'atténuateur à 11 dB
+    slider = ADC(Pin(36, atten=ADC.ATTN_11DB)  #  use the ADC on GPIO 36 and set the attenuator to 11 dB
     while True:
         print("Raw 12 bit value from slider: ",slider.read())
         sleep_ms(100)
