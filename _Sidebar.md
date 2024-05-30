@@ -8,7 +8,7 @@
 * [The NeoPixel] [neopixel]
 * [Slider and NeoPixel Project] [neopixelProject]
 * [The I2C Bus] [i2c]
-* [The OLED Display] oled
+* [The OLED Display] [oled]
 * [Stepping Motors] [steppingMotors]
 * [Exercise Sheet] [exerciseSheet]
 
