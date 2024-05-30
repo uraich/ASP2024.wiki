@@ -8,6 +8,7 @@
 * [The NeoPixel] [neopixel]
 * [Slider and NeoPixel Project] [neopixelProject]
 * [The I2C Bus] [i2c]
+* [The OLED Display] oled
 * [Stepping Motors] [steppingMotors]
 * [Exercise Sheet] [exerciseSheet]
 
@@ -20,5 +21,6 @@
 [neopixel]: https://github.com/uraich/ASP2024/wiki/NeoPixel
 [neopixelProject]: https://github.com/uraich/ASP2024/wiki/Slider-and-NeoPixel-Project
 [i2c]: https://github.com/uraich/ASP2024/wiki/the-i2c-bus
+[oled]: https://github.com/uraich/ASP2024/wiki/OLED-Display
 [steppingMotors]: https://github.com/uraich/ASP2024/wiki/Stepping-Motors
 [exerciseSheet]: https://github.com/uraich/ASP2024/wiki/Exercises
