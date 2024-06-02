@@ -30,3 +30,5 @@ Such a read or write cycle is started with a _start condition_ (SDA high to low 
 ![I2C start stop conditions](images/i2c_start_stop.png)
 The states of the SCL and SDA signals during a data transfer are shown in the following diagram.
 ![I2C write sequence](images/i2c_data_transfer.png)
+## Programming the I2C bus
+All this looks quite complex but fortunately most of the complexity is taken over by the I2C hardware interface and the MicroPython I2C class, which is part of the _machine_ module, already included in the interpreter on flash.
