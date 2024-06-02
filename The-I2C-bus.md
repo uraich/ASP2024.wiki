@@ -39,6 +39,11 @@ In contrast to the MicroPython manual the hardware I2C interface on our WeMos D1
 Creating an I2C object therefore takes the form:
 
     from machine import I2C, Pin
-    i2c = I2C(1, scl=Pin(22), sda=Pin(21)
+    i2c = I2C(1, scl=Pin(22), sda=Pin(21)) # create an I2C object on bus 1 with scl connected to GPIO 22 and SDA to GPIO 21
 
 Once the i2c object is created you can use the methods scan, readfrom, writeto, readfrom_mem, writeto_mem ...
+## Scanning the I2C bus
+Before trying to read or write registers on the I2C slave it is useful to scan the I2C bus making sure the the slave address is recognized on the bus.
+
+    addresses = i2c.scan() # this will return a list of I2C addresses of all I2C slaves seen on the bus.
+
