@@ -1,0 +1,1 @@
+# The SHT30 temperature and humidity sensor
