@@ -9,6 +9,9 @@
 * [Slider and NeoPixel Project] [neopixelProject]
 * [The I2C Bus] [i2c]
 * [The OLED Display] [oled]
+* [SHT30 temperature & humidity] [sht30]
+* [BMP180 temperature and air pressure] [bmp180]
+* [A Meteorology Station] [meteo]
 * [Stepping Motors] [steppingMotors]
 * [Exercise Sheet] [exerciseSheet]
 
@@ -22,5 +25,8 @@
 [neopixelProject]: https://github.com/uraich/ASP2024/wiki/Slider-and-NeoPixel-Project
 [i2c]: https://github.com/uraich/ASP2024/wiki/the-i2c-bus
 [oled]: https://github.com/uraich/ASP2024/wiki/OLED-Display
+[sht30]: https://github.com/uraich/ASP2024/wiki/SHT30
+[bmp180]: https://github.com/uraich/ASP2024/wiki/BMP180
+[meteo]: https://github.com/uraich/ASP2024/wiki/Meteorology-Station
 [steppingMotors]: https://github.com/uraich/ASP2024/wiki/Stepping-Motors
 [exerciseSheet]: https://github.com/uraich/ASP2024/wiki/Exercises
