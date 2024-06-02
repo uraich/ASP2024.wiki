@@ -26,3 +26,4 @@ After this we can use the drawing functions like
 etc.
 
 In fact the driver reserves a memory region with the same size as the display (128x64 bits). Drawing is done into this memory region (the framebuffer) and not onto the display directly. You must call display.show() to copy the framebuffer to the display module.
+In order to write text, the driver uses a _font_ table containing the pixel values for each character. The ASCII code is used as an index into this font table. 
