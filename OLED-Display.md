@@ -31,4 +31,5 @@ In fact the driver reserves a memory region with the same size as the display (1
     display.show() 
 
 to copy the framebuffer to the display module.
+
 In order to write text, the driver uses a _font_ table containing the pixel values for each character. The ASCII code is used as an index into this font table. 
