@@ -31,4 +31,13 @@ Such a read or write cycle is started with a _start condition_ (SDA high to low 
 The states of the SCL and SDA signals during a data transfer are shown in the following diagram.
 ![I2C write sequence](images/i2c_data_transfer.png)
 ## Programming the I2C bus
-All this looks quite complex but fortunately most of the complexity is taken over by the I2C hardware interface and the MicroPython I2C class, which is part of the _machine_ module, already included in the interpreter on flash.
+All this looks quite complex but fortunately most of the complexity is taken over by the I2C hardware interface and the [https://docs.micropython.org/en/latest/esp32/quickref.html#i2s-bus](MicroPython I2C class), which is part of the _machine_ module, already included in the interpreter on flash. See also the general [https://docs.micropython.org/en/latest/library/machine.I2C.html#machine.I2C](I2C description) from the MicroPython manual.
+In contrast to the MicroPython manual the hardware I2C interface on our WeMos D1 bus uses 
+* GPIO 22 for SCL and
+" GPIO 21 for SDA
+Creating an I2C object therefore takes the form:
+
+     from machine import I2C, Pin
+     i2c = I2C(1, scl=Pin(22), sda=Pin(21)
+
+Once the i2c object is created you can use the methods scan, readfrom, writeto, readfrom_mem, writeto_mem ...
