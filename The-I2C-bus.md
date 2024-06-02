@@ -19,3 +19,6 @@ and the
 * 128x64 pixel monochrome OLED display
 
 all of which use the I2C bus.
+## The I2C protocol
+How can we distinguish the devices? Each I2C device has its specific _address_ on the I2C bus. Before sending data, the master will first emit a 7 bit devices address followed be a read/write bit. If an I2C slave with the corresponding address is connected to the bus it will answer with an acknowledge signal. Then the master sends a register address and finally the data to be written to that register. Each data byte is acknowledged by the slave.
+![I2C write sequence](images/i2c_write.png)
