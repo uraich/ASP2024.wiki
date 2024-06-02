@@ -47,3 +47,5 @@ Before trying to read or write registers on the I2C slave it is useful to scan t
 
     addresses = i2c.scan() # this will return a list of I2C addresses of all I2C slaves seen on the bus.
 
+When connecting the two sensors and the OLED display and with a bit of cosmetics to make the output nicer, this is what we see:
+![i2cscan](images/i2c_addresses.png)
