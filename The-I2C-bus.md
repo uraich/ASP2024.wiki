@@ -6,3 +6,5 @@ The I2C bus was invented by Philips in the early 1980. It is used by a number of
 * SDA the data signal
 
 The typical clock frequency is 400 KHz. For a detailed description please consult the "[Understanding the I2C bus](https://www.ti.com/lit/an/slva704/slva704.pdf)" tutorial.
+
+## Typical I2C bus connections
