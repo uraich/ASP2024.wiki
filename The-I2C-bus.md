@@ -26,7 +26,6 @@ In the diagrams, the grey bits are issued by the master, the white ones by the s
 
 The read sequence follows a similar pattern. Again the master emits the slave's I2C address followed by a register address, this time with the read/write bit set to one, followed by the register address to be read. Then the master sends the I2C address a second time, on which the slave returns the data.
 ![I2C write sequence](images/i2c_read.png)
-Such a read or write cycle is started with a _start condition_ and ended with a _stop condition_, see  below.
-![I2C write sequence](images/i2c_start_stop.png)
+Such a read or write cycle is started with a _start condition_ (SDA high to low while SCL is high) and ended with a _stop condition_ (SDA low to high while SCL is high).
 The states of the S signals during a data transfer are shown in the following diagram.
 ![I2C write sequence](images/i2c_data_transfer.png)
