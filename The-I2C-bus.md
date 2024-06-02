@@ -52,3 +52,7 @@ When connecting the two sensors and the OLED display, and with a bit of cosmetic
 ![i2cscan](images/i2c_addresses.png)
 
 Such an I2C scanner program is extremely handy and I use it whenever I start working on a new I2C device. As you can see from the output, I wrote the code back in 2019! You see immediately if the new I2C slave is recognized and ready to be programmed. If you do not see its address, you immediately know that something must be wrong on the hardware side.
+Btw: these are slaves and their addresses:
+* 0x45: SHT30 temperature and humidity sensor
+* 0x77: BMP180 ar pressure and temperature sensor
+* 0x3C: OLED display
