@@ -10,3 +10,12 @@ The typical clock frequency is 400 KHz. For a detailed description please consul
 ## Typical I2C bus connections
 The block diagram below shows a typical I2C arrangement with two I2C busses connected to a single master.
 ![I2C block diagram](images/i2c.png) 
+
+Our ESP32 also provides two I2C interfaces of with I2C bus 0 is reserved for internal use while bus 1 can be used for sensor readout. We have 2 sensors:
+* SHT30: temperature and humidity sensor
+* BME180: air pressure and temperature sensor
+
+and the
+* 128x64 pixel monochrome OLED display
+
+all of which use the I2C bus.
