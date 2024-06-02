@@ -26,5 +26,9 @@ After this we can use the drawing functions like
     display.line(x1,y1,x1,y2)          # draw a line from x1,y1 to x2,y2, the coordinates must be defined before of course
 etc.
 
-In fact the driver reserves a memory region with the same size as the display (128x64 bits). Drawing is done into this memory region (the framebuffer) and not onto the display directly. You must call display.show() to copy the framebuffer to the display module.
+In fact the driver reserves a memory region with the same size as the display (128x64 bits). Drawing is done into this memory region (the framebuffer) and not onto the display directly. You must call 
+
+    display.show() 
+
+to copy the framebuffer to the display module.
 In order to write text, the driver uses a _font_ table containing the pixel values for each character. The ASCII code is used as an index into this font table. 
