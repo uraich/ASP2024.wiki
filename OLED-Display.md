@@ -7,3 +7,22 @@ The 128x64 display uses an [SSD1306](https://cdn-shop.adafruit.com/datasheets/SS
 |  128x64 display module | prototype shield front view | prototype shield back view |
 |:----------------------:|:---------------------------:|:--------------------------:|
 | ![128x64 oled](images/oled_front.png) | ![oled proto front](images/oled_proto_front.png) | ![oled proto back](images/oled_proto_back.png) |
+
+When connecting the OLED (**O**rganic **LED**) module to the WeMos D1 bus and running the I2C scanner program we will see its I2C address 0x3c appear.
+## Programming the display
+As this is a pixel based display, the pixels must be set individually for any graphics or text to be shown. This is particularly difficult when it comes to text. Fortunately we have a again a [https://docs.micropython.org/en/latest/esp8266/tutorial/ssd1306.html](SSD1306 driver) at our disposal, which relieves us from this complexity.
+When using the I2C interface, this is how we can create a display object:
+    from machine import I2C,Pin
+    from ssd1306 import SSD1306_I2C
+
+    # using the default I2C address, which is 0x3c
+    i2c = I2C(1,scl=Pin(22),sda=Pin(21))
+    display = SSD1306_I2C(128, 64, i2c) # create a display object of 128x64 pixels with I2C interface
+
+After this we can use the drawing functions like
+* display.text("Hello World!)
+* display.fill(0)              # writes zeroes (dark) onto all pixels and therefore clears the screen
+* display.line(x1,y1,x1,y2)
+etc.
+
+In fact the driver reserves a memory region with the same size as the display (128x64 bits). Drawing is done into this memory region (the framebuffer) and not onto the display directly. You must call display.show() to copy the framebuffer to the display module.
