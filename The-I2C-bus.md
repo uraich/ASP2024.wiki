@@ -1,0 +1,8 @@
+# The **I**nter-**I**ntegrated **C**ircuit (I2C) bus
+The I2C bus was invented by Philips in the early 1980. It is used by a number of sensors and actuators to communicate between the CPU and the sensor. I2C provides synchronous serial communication and is a master-slave protocol. The master (usually the interface provided by the CPU) sends commands to its slaves which answer. Data may be written to the slave registers or read from them. Since the protocol is synchronous we need 4 connections:
+* Vcc power
+* GND
+* SCL a clock signal
+* SDA the data signal
+
+The typical clock frequency is 400 KHz. For a detailed description please consult the "[Understanding the I2C bus](https://www.ti.com/lit/an/slva704/slva704.pdf)" tutorial.
