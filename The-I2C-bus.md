@@ -13,18 +13,19 @@ The block diagram below shows a typical I2C arrangement with two I2C busses conn
 
 Our ESP32 also provides two I2C interfaces of with I2C bus 0 is reserved for internal use while bus 1 can be used for sensor readout. We have 2 sensors:
 * SHT30: temperature and humidity sensor
-* BME180: air pressure and temperature sensor
+* BMP180: air pressure and temperature sensor
 
 and the
 * 128x64 pixel monochrome OLED display
 
 all of which use the I2C bus.
 ## The I2C protocol
-How can we distinguish the devices? Each I2C device has its specific _address_ on the I2C bus. Before sending data, the master will first emit a 7 bit devices address followed be a read/write bit, set to zero in case of a write command. If an I2C slave with the corresponding address is connected to the bus it will answer with an acknowledge signal. Then the master sends a register address and finally the data to be written to that register. Each data byte is acknowledged by the slave.
+How can we distinguish the devices? Each I2C device has its specific _address_ on the I2C bus. Before sending data, the master will first emit a 7 bit devices address followed be a read/write bit, set to zero in case of a write command. This means that up to 127 I2C devices can be connected to a single bus. If an I2C slave with the corresponding address is connected to the bus it will answer with an acknowledge signal. Then the master sends a register address and finally the data to be written to that register. Each data byte is acknowledged by the slave.
 ![I2C write sequence](images/i2c_write.png)
 In the diagrams, the grey bits are issued by the master, the white ones by the slave.
 
 The read sequence follows a similar pattern. Again the master emits the slave's I2C address followed by a register address, this time with the read/write bit set to one, followed by the register address to be read. Then the master sends the I2C address a second time, on which the slave returns the data.
+
 ![I2C write sequence](images/i2c_read.png)
 Such a read or write cycle is started with a _start condition_ (SDA high to low while SCL is high) and ended with a _stop condition_ (SDA low to high while SCL is high).
 ![I2C start stop conditions](images/i2c_start_stop.png)
@@ -53,6 +54,6 @@ When connecting the two sensors and the OLED display, and with a bit of cosmetic
 
 Such an I2C scanner program is extremely handy and I use it whenever I start working on a new I2C device. As you can see from the output, I wrote the code back in 2019! You see immediately if the new I2C slave is recognized and ready to be programmed. If you do not see its address, you immediately know that something must be wrong on the hardware side.
 Btw: these are slaves and their addresses:
-* 0x45: SHT30 temperature and humidity sensor
-* 0x77: BMP180 ar pressure and temperature sensor
+* 0x45: SHT30 
+* 0x77: BMP180 
 * 0x3C: OLED display
