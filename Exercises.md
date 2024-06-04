@@ -197,6 +197,15 @@ Find the addresses of all I2C slaves connected to the bus and print them. Use th
 |      |      1        |  22  |       |
 | GPIO |               |      |   21  |
 
+You can find the MicroPython functions to be used with the I2C bus on
+[https://docs.micropython.org/en/latest/esp32/quickref.html#hardware-i2c-bus](https://docs.micropython.org/en/latest/esp32/quickref.html#hardware-i2c-bus) and
+[https://docs.micropython.org/en/latest/library/machine.I2C.html#machine.I2C](https://docs.micropython.org/en/latest/library/machine.I2C.html#machine.I2C)
+i2c.scan returns an address list of all I2C slaves found on the bus. With just the SHT30 connected you should see:
+
+Write a script which creates on I2C object on bus 1 with SCL=22, SDA=21 and scan the bus. Print the I2C addresses of all modules found.
+You may connect all three I2C modules in the kit (BMP180, SHT30 and SSD1306 OLED display) and verify that you get the 3 I2C addresses
+(0x3c, 0x45 and 0x77) corresponding to these devices.
+![i2c scan simple](images/i2c_addr_simple.png)
 
 ## Exercise on the stepping motor
 Before you start programming, the stepper motor driver card must be connected to the WeMos D1 mini bus. Please make the connections as described in the [connection table](Stepping-Motors#connecting-the-driver-card-to-the-wemos-d1-mini-bus). Please double check the connections before powering the micro-controller.
