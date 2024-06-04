@@ -227,6 +227,21 @@ Write a program that reads temperature and air pressure using the [Bmp180Class](
 
 You must first create a Bmp180Class object, then start a measurement and finally read the temperature (in °C) and pressure (in hPa) values.
 
+## The SHT30
+The SHT30 is a temperature and relative humidity sensor with an I2C interface. Just like the BMP180 programming it can be rather difficult for a beginner. However, again a driver class is available in the MicroPython interpreter making temperature and humidity measurements very easy.
+
+## A Weather Station
+In the previous exercises we have learned how to get at temperature, relative humidity and air pressure, which are the main parameters needed for a weather station. We have also learned how to write text to the OLED display.
+In this exercise we will combine the previous exercises in a way to implement a simple weather station.
+* First write a program that prints a frame of the following shape:
+    Weather Station
+
+    Temp:           C        # the ° character does not exits on the OLED display
+    Humidity:       %
+    Press:        hPa
+* Write a program that prints temperature, relative humidity and air pressure to the serial terminal
+* add the measured values into the frame on the OLED display
+
 ## Exercise on the stepping motor
 Before you start programming, the stepper motor driver card must be connected to the WeMos D1 mini bus. Please make the connections as described in the [connection table](Stepping-Motors#connecting-the-driver-card-to-the-wemos-d1-mini-bus). Please double check the connections before powering the micro-controller.
 
