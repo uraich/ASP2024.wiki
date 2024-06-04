@@ -194,8 +194,8 @@ Find the addresses of all I2C slaves connected to the bus and print them. Use th
 
 |      |  Bus number   | SCL  |  SDA  |
 |:----:|:-------------:|:----:|:-----:|
-|      |      1        |  22  |       |
-| GPIO |               |      |   21  |
+|      |      1        |      |       |
+| GPIO |               |  22  |   21  |
 
 You can find the MicroPython functions to be used with the I2C bus on
 [https://docs.micropython.org/en/latest/esp32/quickref.html#hardware-i2c-bus](https://docs.micropython.org/en/latest/esp32/quickref.html#hardware-i2c-bus) and
