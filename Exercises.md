@@ -223,7 +223,7 @@ The BMP180 has an ID register which returns a constant value (0x55) when read. T
 
 For programming details please refer to [BMP180 programming](BMP180#programming-the-bmp180).
 ## Using the Bmp180Class
-Write a program that reads temperature and air pressure using the Bmp180Class.
+Write a program that reads temperature and air pressure using the [Bmp180Class](BMP180#the-bmp180-class).
 
 You must first create a Bmp180Class object, then start a measurement and finally read the temperature (in °C) and pressure (in hPa) values.
 
