@@ -187,6 +187,17 @@ Here is the color sequence:
 	 
 When lighting the LED, use the color from the color table.
 
+##  Exercises on the I2C bus
+### Finding I2C addresses
+Connect the BMP180 temperature and air pressor sensor to the WeMos D1 mini bus.
+Find the addresses of all I2C slaves connected to the bus and print them. Use the ESP32 hardware interface of the I2C bus connected to bus no. 1. The I2C interface uses the following pins:
+
+|      |  Bus number   | SCL  |  SDA  |
+|:----:|:-------------:|:----:|:-----:|
+|      |      1        |  22  |       |
+| GPIO |               |      |   21  |
+
+
 ## Exercise on the stepping motor
 Before you start programming, the stepper motor driver card must be connected to the WeMos D1 mini bus. Please make the connections as described in the [connection table](Stepping-Motors#connecting-the-driver-card-to-the-wemos-d1-mini-bus). Please double check the connections before powering the micro-controller.
 
