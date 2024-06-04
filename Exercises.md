@@ -205,7 +205,26 @@ i2c.scan returns an address list of all I2C slaves found on the bus. With just t
 Write a script which creates on I2C object on bus 1 with SCL=22, SDA=21 and scan the bus. Print the I2C addresses of all modules found.
 You may connect all three I2C modules in the kit (BMP180, SHT30 and SSD1306 OLED display) and verify that you get the 3 I2C addresses
 (0x3c, 0x45 and 0x77) corresponding to these devices.
+
 ![i2c scan simple](images/i2c_addr_simple.png)
+
+**Too easy?** 
+The I2C scanner program is extremely useful whenever a new I2C module is being worked on. It allows to make sure that the connection is correct hardware wise and that possible problems are only related to software. For this reason we can improve the program visually representing the I2C addresses found in a nice table.
+
+![i2c addresses](images/i2c_addresses.png)
+
+## The BMP180 air pressure sensor
+In order to further explore I2C access we want to try reading and writing a register on the BMP180 air pressure sensor. Please consult the [https://cdn-shop.adafruit.com/datasheets/BST-BMP180-DS000-09.pdf](BMP180 data sheet) for details. 
+The BMP180 has an ID register which returns a constant value (0x55) when read. The register has the address 0xd0.
+
+* Write a program that reads the BMP180 ID register and returns its value. Use the method _readfrom_mem_ of the MicroPython I2C class to accomplish this.
+* Write the value 0xC0 to the BMP180 ctrl_meas register (method _writeto_mem_) and read the register back. Make sure you read the same value that you have written.
+* You may also try to start a measurement and check if the conversion has been accomplished by looking at the sco bit in the ctrl_meas register.
+
+## Using the Bmp180Class
+Write a program that reads temperature and air pressure using the Bmp180Class.
+
+You must first create a Bmp180Class object, then start a measurement and finally read the temperature (in °C) and pressure (in hPa) values.
 
 ## Exercise on the stepping motor
 Before you start programming, the stepper motor driver card must be connected to the WeMos D1 mini bus. Please make the connections as described in the [connection table](Stepping-Motors#connecting-the-driver-card-to-the-wemos-d1-mini-bus). Please double check the connections before powering the micro-controller.
