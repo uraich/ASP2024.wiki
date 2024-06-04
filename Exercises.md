@@ -242,6 +242,8 @@ In this exercise we will combine the previous exercises in a way to implement a 
 * Write a program that prints temperature, relative humidity and air pressure to the serial terminal
 * add the measured values into the frame on the OLED display
 
+![weather app](images/weather.png)
+
 ## Exercise on the stepping motor
 Before you start programming, the stepper motor driver card must be connected to the WeMos D1 mini bus. Please make the connections as described in the [connection table](Stepping-Motors#connecting-the-driver-card-to-the-wemos-d1-mini-bus). Please double check the connections before powering the micro-controller.
 
