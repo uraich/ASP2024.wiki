@@ -221,6 +221,7 @@ The BMP180 has an ID register which returns a constant value (0x55) when read. T
 * Write the value 0xC0 to the BMP180 ctrl_meas register (method _writeto_mem_) and read the register back. Make sure you read the same value that you have written.
 * You may also try to start a measurement and check if the conversion has been accomplished by looking at the sco bit in the ctrl_meas register.
 
+For programming details please refer to [BMP180 programming](BMP180#programming-the-bmp180).
 ## Using the Bmp180Class
 Write a program that reads temperature and air pressure using the Bmp180Class.
 
