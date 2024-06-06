@@ -221,7 +221,7 @@ The [SSD1306 documentation](https://docs.micropython.org/en/latest/esp8266/tutor
 * Then copy/paste the example code showing the MicroPython logo and some text.
 * Try the graphics draw lines, rectangles, circles, text triangles (there is no primitive to draw triangles but you can easily draw them by drawing 3 lines)
 Here is how the result may look like:
-| ![lines](images/lines.png) | ![](images/rectangles.png) |
+| ![lines](images/lines.png) | ![rectangles](images/rectangles.png) |
 |:--------------------------:|:--------------------------:|
 | ![text](images/text.png)   | ![circles](images/circles.png) |
 
