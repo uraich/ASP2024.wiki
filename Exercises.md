@@ -219,7 +219,8 @@ The SSD1306 class does not write into the display's pixel memory directly but us
 The [SSD1306 documentation](https://docs.micropython.org/en/latest/esp8266/tutorial/ssd1306.html) shows how to use the driver and also provides simple example code. Just remember that on our ESP32 SCL is connected to GPIO 21 and SDA to GPIO 22.
 * Modify the example code correspondingly and try the "Hello World!" example.
 * Then copy/paste the example code showing the MicroPython logo and some text.
-* Try the graphics draw lines, rectangles, circles, text triangles (there is no primitive to draw triangles but you can easily draw them by drawing 3 lines)
+* Try the graphics primitives to draw lines, rectangles, circles, text, triangles (there is no primitive to draw triangles but you can easily draw them by drawing 3 lines). You may also experiment with filling these graphics elements.
+
 Here is how the result may look like:
 
 | ![lines](images/lines.png) | ![rectangles](images/rectangles.png) |
