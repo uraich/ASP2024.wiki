@@ -1,5 +1,5 @@
 # A 128x64 pixel OLED Display
-While it is possible to transfer data, like measurement results from the sensors, to a PC for visualization, it is often more convenient to display these data locally. Like this, communication between the micro-controller and the PC is not needed.
+While it is possible to transfer data, like measurement results from the sensors to a PC for visualization, it is often more convenient to display these data locally. Like this, communication between the micro-controller and the PC is not needed.
 Several display modules are available for the WeMos D1 mini bus, from a simple 64x48 pixel mono-chrome display to a 320x240 pixel color display with touch screen, suitable for local GUI (**G**raphical **U**ser **I**nterface) applications.
 Of course the price is aligned with the performance.
 The 64x48 pixel display is a bit too limited but a 128x64 pixel monochrome display is available, unfortunately not as a WeMos D1 shield. 
