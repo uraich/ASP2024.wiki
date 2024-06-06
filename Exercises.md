@@ -223,7 +223,7 @@ The [SSD1306 documentation](https://docs.micropython.org/en/latest/esp8266/tutor
 Here is how the result may look like:
 | ![lines](images/lines.png) | ![](images/rectangles.png) |
 |:--------------------------:|:--------------------------:|
-| [images/text.png](text)    | ![circles](images/circles.png) |
+| ![text](images/text.png)   | ![circles](images/circles.png) |
 
 ## The BMP180 air pressure sensor
 In order to further explore I2C access we want to try reading and writing a register on the BMP180 air pressure sensor. Please consult the [https://cdn-shop.adafruit.com/datasheets/BST-BMP180-DS000-09.pdf](BMP180 data sheet) for details. 
