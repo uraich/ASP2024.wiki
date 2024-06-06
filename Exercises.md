@@ -226,6 +226,8 @@ Here is how the result may look like:
 |:--------------------------:|:------------------------------------:|
 | ![text](images/text.png)   | ![circles](images/circles.png)       |
 
+The text examples shows all ASCII characters from 0x20 to 0x7e. The other codes are command codes and are not visible.
+
 ## The BMP180 air pressure sensor
 In order to further explore I2C access we want to try reading and writing a register on the BMP180 air pressure sensor. Please consult the [https://cdn-shop.adafruit.com/datasheets/BST-BMP180-DS000-09.pdf](BMP180 data sheet) for details. 
 The BMP180 has an ID register which returns a constant value (0x55) when read. The register has the address 0xd0.
