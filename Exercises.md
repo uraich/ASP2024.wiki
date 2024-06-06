@@ -214,7 +214,7 @@ The I2C scanner program is extremely useful whenever a new I2C module is being w
 ![i2c addresses](images/i2c_addresses.png)
 
 ## The SSD1306 display driver and the 128x64 pixel OLED display
-Instead of reading and writing the SSD1306 registers directly, we will rely on a software module, the SSD1306 class, which is already included in the MicroPython firmware. In fact the SSD1306 class is a sub-class of framebuf and inherits all its methods. 
+Instead of reading and writing the SSD1306 registers directly, we will rely on a software module, the SSD1306 class, which is already included in the MicroPython firmware. In fact the SSD1306 class is a sub-class of [framebuf](https://docs.micropython.org/en/latest/library/framebuf.html#module-framebuf) and inherits all its methods. 
 The SSD1306 class does not write into the display's pixel memory directly but uses a memory buffer on the ESP32 RAM having the same size as the display.
 The [SSD1306 documentation](https://docs.micropython.org/en/latest/esp8266/tutorial/ssd1306.html) shows how to use the driver and also provides simple example code. Just remember that on our ESP32 SCL is connected to GPIO 21 and SDA to GPIO 22.
 * Modify the example code correspondingly and try the "Hello World!" example.
