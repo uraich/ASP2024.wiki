@@ -57,7 +57,7 @@ The I2C scanner program is used each time a new I2C module is worked with. There
 
 ![i2cscan](images/i2c_addresses.png)
 
-As you can see from the output, I wrote the code back in 2019! You see immediately if the new I2C slave is recognized and ready to be programmed. If its address, is missing in the table, you know that something must be wrong on the hardware side.
+As you can see from the output, I wrote the code back in 2019! You notice immediately if the new I2C slave is recognized and ready to be programmed. If its address is missing in the table, you know that something must be wrong on the hardware side.
 Btw: these are slaves and their addresses:
 * 0x45: SHT30 
 * 0x77: BMP180 
