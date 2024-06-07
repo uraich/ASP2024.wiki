@@ -12,6 +12,7 @@ When connecting the OLED (**O**rganic **LED**) module to the WeMos D1 bus and ru
 ## Programming the display
 As this is a pixel based display, the pixels must be set individually for any graphics or text to be shown. This is particularly difficult when it comes to text. Fortunately we have a again a [SSD1306 driver](https://docs.micropython.org/en/latest/esp8266/tutorial/ssd1306.html) at our disposal, which relieves us from this complexity.
 When using the I2C interface, this is how we can create a display object:
+
     from machine import I2C,Pin
     from ssd1306 import SSD1306_I2C
 
