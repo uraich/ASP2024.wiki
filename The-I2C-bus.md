@@ -33,7 +33,7 @@ The states of the SCL and SDA signals during a data transfer are shown in the fo
 ![I2C write sequence](images/i2c_data_transfer.png)
 ## Programming the I2C bus
 All this looks quite complex but fortunately most of the complexity is taken over by the I2C hardware interface and the 
-[MicroPython I2C class](https://docs.micropython.org/en/latest/esp32/quickref.html#i2s-bus), which is part of the _machine_ module, already included in the interpreter on flash. See also the general [https://docs.micropython.org/en/latest/library/machine.I2C.html#machine.I2C](I2C description) from the MicroPython manual.
+[MicroPython I2C class](https://docs.micropython.org/en/latest/esp32/quickref.html#i2s-bus), which is part of the _machine_ module, already included in the interpreter on flash. See also the general [I2C description](https://docs.micropython.org/en/latest/library/machine.I2C.html#machine.I2C) from the MicroPython manual.
 In contrast to the MicroPython manual the hardware I2C interface on our WeMos D1 bus uses 
 * GPIO 22 for SCL and
 " GPIO 21 for SDA
