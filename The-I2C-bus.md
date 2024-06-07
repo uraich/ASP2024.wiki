@@ -49,11 +49,15 @@ Before trying to read or write registers on the I2C slave it is useful to scan t
 
     addresses = i2c.scan() # this will return a list of I2C addresses of all I2C slaves seen on the bus.
 
-When connecting the two sensors and the OLED display, and with a bit of cosmetics to make the output nicer, this is what we see:
+When connecting the two sensors and the OLED display this is what we would see:
+
+![simple i2cscan](images/i2c_addr_simple.png)
+
+The I2C scanner program is used each time a new I2C module is worked with. Therefore it is worth the effort to put a bit of cosmetics around the output to make it look nicer.
 
 ![i2cscan](images/i2c_addresses.png)
 
-Such an I2C scanner program is extremely handy and I use it whenever I start working on a new I2C device. As you can see from the output, I wrote the code back in 2019! You see immediately if the new I2C slave is recognized and ready to be programmed. If you do not see its address, you immediately know that something must be wrong on the hardware side.
+As you can see from the output, I wrote the code back in 2019! You see immediately if the new I2C slave is recognized and ready to be programmed. If you do not see its address, you know that something must be wrong on the hardware side.
 Btw: these are slaves and their addresses:
 * 0x45: SHT30 
 * 0x77: BMP180 
