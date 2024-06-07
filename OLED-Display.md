@@ -27,10 +27,13 @@ After this we can use the drawing functions like
     display.line(x1,y1,x1,y2)          # draw a line from x1,y1 to x2,y2, the coordinates must be defined before of course
 etc.
 
-In fact the driver reserves a memory region with the same size as the display (128x64 bits). Drawing is done into this memory region (the framebuffer) and not onto the display directly. You must call 
+In fact the driver is a sub-class of framebuf which reserves a memory region with the same size as the display (128x64 bits). Drawing is done into this memory region (the framebuffer) and not onto the display directly. You must call 
 
-    display.show() 
-
+    display.show()
+ 
 to copy the framebuffer to the display module.
+
+framebuf provides a big number of drawing primitives and since it is the super class of SSD1306, all these primitives are available to the SSD1306 class as well. Please consult the [framebuf description ](https://docs.micropython.org/en/latest/library/framebuf.html) in the MicroPython manual for details.
+
 
 In order to write text, the driver uses a _font_ table containing the pixel values for each character. The ASCII code is used as an index into this font table. 
