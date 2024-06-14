@@ -34,6 +34,7 @@ Once the sht30 object has been successfully created we can use its methods. The 
 * get the results
 * calculate the check-sums and verify they are correct.
 
+
     # read out the serial number
     print("Serial number: 0x{:02x}".format(sht30.serialNumber()))
 
