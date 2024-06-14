@@ -6,4 +6,23 @@ As you can see, programming the SHT30 is again quite a complex task. For all det
 
 ![SHT30](images/sht30-1.png)
 
-## Like for the BMZ180, a driver class for the SHT30 is already available in the MicroPython firmware. This driver gives access to all the different SHT30 modes and therefore has a big number of functions. The driver is described in the IoT course description at the University of Cape Coast, Ghana [https://afnog.iotworkshop.africa/do/view/IoT_Course_English/SHT30NopI2CTemperatureAndHumiditySensor](https://afnog.iotworkshop.africa/do/view/IoT_Course_English/SHT30NopI2CTemperatureAndHumiditySensor)
+## The SHT3X class
+Like for the BPM180, a driver class for the SHT30 is already available in the MicroPython firmware. This driver gives access to all the different SHT30 modes and therefore has a big number of functions. The driver is described in the IoT course description at the University of Cape Coast, Ghana [https://afnog.iotworkshop.africa/do/view/IoT_Course_English/SHT30NopI2CTemperatureAndHumiditySensor](https://afnog.iotworkshop.africa/do/view/IoT_Course_English/SHT30NopI2CTemperatureAndHumiditySensor)
+
+For our purpose we only need a limited number of calls:
+
+First the class must be imported and an SHT3X object must be created:
+
+    # import the SHT3X class
+    from sht3x import SHT3X,SHT3XError
+    import sys,time
+    
+    # create a SHT3X object
+    try:
+        sht30 = SHT3X()
+    except SHT3XError as exception:
+        if exception.error_code == SHT3XError.BUS_ERROR:
+            print("SHT30 module not found on the I2C bus, please connect it")
+            sys.exit(-1)
+        else:
+            raise exception
