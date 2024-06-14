@@ -26,3 +26,22 @@ First the class must be imported and an SHT3X object must be created:
             sys.exit(-1)
         else:
             raise exception
+
+The constructor already checks if a SHT30 module is connected and raises an error if this is not the case. The try .. except clause allows to capture this error and treat it.
+
+Once the sht30 object has been successfully created we can use its methods. The getTempAndHumi() method will 
+* start the measurement (you can select the measurement modes using its parameters, but for us the defaults will do)
+* get the results
+* calculate the check-sums and verify they are correct.
+
+    # read out the serial number
+    print("Serial number: 0x{:02x}".format(sht30.serialNumber()))
+
+    # demonstrate a single shot measurement with clock-stretching
+    print("Measure with clock stretching")
+    while True:
+        tempC, humi = sht30.getTempAndHumi()
+        print("Temperature: ",tempC,"°C, Humidity: ",humi,"%")
+        time.sleep(1)
+
+
