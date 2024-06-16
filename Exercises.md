@@ -252,9 +252,9 @@ In this exercise we will combine the previous exercises in a way to implement a 
 * First write a program that prints a frame of the following shape:
     Weather Station
 
-    Temp:           C        # the ° character does not exits on the OLED display
-    Humidity:       %
-    Press:        hPa
+    + Temp:           C        # the ° character does not exits on the OLED display
+    + Humidity:       %
+    + Press:        hPa
 * Write a program that prints temperature, relative humidity and air pressure to the serial terminal
 * add the measured values into the frame on the OLED display
 
