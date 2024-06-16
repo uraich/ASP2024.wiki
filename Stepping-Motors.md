@@ -122,3 +122,10 @@ This is what we call half step mode and it is a combination of single and double
 
 
 Again, apart from the fact that we must now pass through a table of 8 entries instead of 4, the program does not change. If we use the signature of all bits being zero as end of table indicator then no change at all is required.
+
+## The stepper motor driver class
+Like for the sensors and the OLED display, the driver class _steppingMotor_ is included in the MicroPython firmware. It provides the following methods:
+* steppingMotor(): the constructor method defines the GPIO pins to be used and creates the tables explained above for the different stepping modes. "Single Step Forward" is selected as default mode and the wait time between steps is set to 2 ms.
+* clrAll(): sets all 4 phase pins to GND.
+* stepMode(mode): sets the stepping mode (or returns the currently set mode if mode == None). The modes can be
+   + SINGLE_PHASE_FORWARD
