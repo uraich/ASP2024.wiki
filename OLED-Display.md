@@ -37,8 +37,8 @@ framebuf provides a big number of drawing primitives and since it is the super c
 
 
 ## Writing text
-In order to write text, the driver uses a _font_ table containing the pixel values for each character. The ASCII code is used as an index into this font table. The standard font uses 8x8 pixels for each character where the space between the characters is already included. This means that horizontally we can write a maximum of 16 characters (16*8 = 128 which is the horizontal resolution)
-Vertically we should leave a space of 2 pixels between each text line. This leaves us with 6 lines.
+In order to write text, the driver uses a _font_ table containing the pixel values for each character. The ASCII code is used as an index into this font table. The standard font uses 8x8 pixels for each character where horizontally the space between the characters is already included. This means that horizontally we can write a maximum of 16 characters (16*8 = 128 which is the horizontal resolution)
+Vertically we should leave a space of 2 pixels between each text line. This leaves us with 6 lines and therefore 16*6 = 96 characters total.
 
 ![characters in pixels](images/charPixels.png)
 
