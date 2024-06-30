@@ -245,6 +245,7 @@ You must first create a Bmp180Class object, then start a measurement and finally
 
 ## The SHT30
 The SHT30 is a temperature and relative humidity sensor with an I2C interface. Just like the BMP180 programming it can be rather difficult for a beginner. However, again a driver class is available in the MicroPython interpreter making temperature and humidity measurements very easy.
+* Write a program that makes a temperature and humidity measurement at a frequency of 1 Hz. Print the results onto the serial monitor.
 
 ## A Weather Station
 In the previous exercises we have learned how to get at temperature, relative humidity and air pressure, which are the main parameters needed for a weather station. We have also learned how to write text to the OLED display.
