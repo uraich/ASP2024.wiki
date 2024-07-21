@@ -24,7 +24,7 @@ After this we can use the drawing functions like
 
     display.text("Hello World!",0,0,1) # write Hello World! to position 0,0 (top left), 1 means pixel is on 
     display.fill(0)                    # writes zeroes (dark) onto all pixels and therefore clears the screen
-    display.line(x1,y1,x1,y2)          # draw a line from x1,y1 to x2,y2, the coordinates must be defined before of course
+    display.line(x1,y1,x1,y2,1)        # draw a line from x1,y1 to x2,y2, the coordinates must be defined before of course
 etc.
 
 In fact the driver is a sub-class of framebuf which reserves a memory region with the same size as the display (128x64 bits). Drawing is done into this memory region (the framebuffer) and not onto the display directly. You must call 
