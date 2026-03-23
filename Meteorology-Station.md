@@ -5,7 +5,7 @@ The text on the screen consists of a constant part and the changing data from th
 
 ![weather station frame](images/meteo_frame.png)
 
-After that we make a temperature, humidity and pressure measurement every second and we add the result to the screen:
+After that we make a temperature, humidity and pressure measurement every second and we add the result to the screen, overwriting the previous measurements.
 On the photo you see the CPU, the SHT30 and the TFT display. The BMP180 sits under the SHT30 shield.
 
 ![weather station](images/meteo.png)
