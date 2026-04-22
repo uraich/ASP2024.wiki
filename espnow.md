@@ -9,4 +9,18 @@ We will develop a small project, demonstrating these communication facilities. I
 
 ## Setting up the communication
 In order for the sender to know, where it has to send the messages to, it must know the MAC address of the receiving ESP32. Of course the WiFi hardware must be switched on as well. Here is a code snippet showing how this is done:
+# A WLAN interface must be active to send()/recv()
+```
+sta = network.WLAN(network.WLAN.IF_STA)
+sta.active()
 
+mac = sta.config('mac')
+print("My MAC address is: ",end="")
+for i in range(len(mac)-1):
+    print("{:02x}:".format(mac[i]),end="")
+print("{:02x}".format(mac[len(mac)-1]))
+
+# create an espnow object
+e = ESPNow()
+e.active(True)
+```
