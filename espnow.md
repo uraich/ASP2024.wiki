@@ -1,7 +1,7 @@
 # Communicating between two ESP32 boards
 The ESP32 has a WiFi interface on chip, allowing it to connect to the Internet via WiFi and, doing so, communicating with the world. Communicating via WiFi requires an Internet connection through the local router with all its security constraints. 
 
-Espressif, the maker of the ESP32, has designed **espnow**, a simple communication protocol, which makes use of the WiFi interface hardware, but which does not need any Internet connection. This allows a number of ESP32 devices to communicate with each other without going through the Internet protocol stack. 
+Espressif, the maker of the ESP32, has designed **espnow**, a simple communication protocol, which makes use of the WiFi interface hardware, but which does not need any Internet connection. This allows a number of ESP32 devices to communicate with each other without going through the Internet protocol stack. The MicroPython firmware already provides the [interface to espnow](https://docs.micropython.org/en/latest/library/espnow.html).
 ## Demonstrating communication
 We will develop a small project, demonstrating these communication facilities. It makes use of 2 programs running on 2 ESP32 boards:
 * The sender reads the state of a push-button switch and sends it as a text message to the receiver program.
