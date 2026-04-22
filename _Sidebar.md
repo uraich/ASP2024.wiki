@@ -30,5 +30,5 @@
 [bmp180]: https://github.com/uraich/ASP2026/wiki/BMP180
 [meteo]: https://github.com/uraich/ASP2026/wiki/Meteorology-Station
 [steppingMotors]: https://github.com/uraich/ASP2026/wiki/Stepping-Motors
-[Communication]: https://github.com/uraich/ASP2026/wiki/espnow 
+[espnow]: https://github.com/uraich/ASP2026/wiki/espnow 
 [exerciseSheet]: https://github.com/uraich/ASP2026/wiki/Exercises
