@@ -13,6 +13,7 @@
 * [SHT30 temperature & humidity] [sht30]
 * [A Meteorology Station] [meteo]
 * [Stepping Motors] [steppingMotors]
+* [Communication] [espnow]
 * [Exercise Sheet] [exerciseSheet]
 
 [home]: https://github.com/uraich/ASP2024/wiki
