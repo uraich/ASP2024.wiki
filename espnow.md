@@ -5,4 +5,8 @@ Espressif, the maker of the ESP32, has designed **espnow**, a simple communicati
 ## Demonstrating communication
 We will develop a small project, demonstrating these communication facilities. It makes use of 2 programs running on 2 ESP32 boards:
 * The sender reads the state of a push-button switch and sends it as a text message to the receiver program.
-* The receiver reads the message and switches an LED depending on the state of the switch
+* The receiver reads the message and switches an LED depending on the state of the switch.
+
+## Setting up the communication
+In order for the sender to know, where it has to send the messages to, it must know the MAC address of the receiving ESP32. Of course the WiFi hardware must be switched on as well. Here is a code snippet showing how this is done:
+
