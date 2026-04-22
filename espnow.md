@@ -26,3 +26,4 @@ print("{:02x}".format(mac[len(mac)-1]))
 e = ESPNow()
 e.active(True)
 ```
+This activates the network hardware, gets and prints the MAC address and enables espnow.
