@@ -16,19 +16,19 @@
 * [Communication] [espnow]
 * [Exercise Sheet] [exerciseSheet]
 
-[home]: https://github.com/uraich/ASP2024/wiki
-[hardware]: https://github.com/uraich/ASP2024/wiki/The-Hardware
-[basicPython]: https://github.com/uraich/ASP2024/wiki/Basic-Python
-[modules]: https://github.com/uraich/ASP2024/wiki/Modules
-[gpio]: https://github.com/uraich/ASP2024/wiki/GPIO
-[analogueSignals]: https://github.com/uraich/ASP2024/wiki/Analogue-Signals
-[neopixel]: https://github.com/uraich/ASP2024/wiki/NeoPixel
-[neopixelProject]: https://github.com/uraich/ASP2024/wiki/Slider-and-NeoPixel-Project
-[i2c]: https://github.com/uraich/ASP2024/wiki/the-i2c-bus
-[oled]: https://github.com/uraich/ASP2024/wiki/OLED-Display
-[sht30]: https://github.com/uraich/ASP2024/wiki/SHT30
-[bmp180]: https://github.com/uraich/ASP2024/wiki/BMP180
-[meteo]: https://github.com/uraich/ASP2024/wiki/Meteorology-Station
-[steppingMotors]: https://github.com/uraich/ASP2024/wiki/Stepping-Motors
-[Communication]: https://github.com/uraich/ASP2024/wiki/espnow 
-[exerciseSheet]: https://github.com/uraich/ASP2024/wiki/Exercises
+[home]: https://github.com/uraich/ASP2026/wiki
+[hardware]: https://github.com/uraich/ASP2026/wiki/The-Hardware
+[basicPython]: https://github.com/uraich/ASP2026/wiki/Basic-Python
+[modules]: https://github.com/uraich/ASP2026/wiki/Modules
+[gpio]: https://github.com/uraich/ASP2026/wiki/GPIO
+[analogueSignals]: https://github.com/uraich/ASP2026/wiki/Analogue-Signals
+[neopixel]: https://github.com/uraich/ASP2026/wiki/NeoPixel
+[neopixelProject]: https://github.com/uraich/ASP2026/wiki/Slider-and-NeoPixel-Project
+[i2c]: https://github.com/uraich/ASP2026/wiki/the-i2c-bus
+[oled]: https://github.com/uraich/ASP2026/wiki/OLED-Display
+[sht30]: https://github.com/uraich/ASP2026/wiki/SHT30
+[bmp180]: https://github.com/uraich/ASP2026/wiki/BMP180
+[meteo]: https://github.com/uraich/ASP2026/wiki/Meteorology-Station
+[steppingMotors]: https://github.com/uraich/ASP2026/wiki/Stepping-Motors
+[Communication]: https://github.com/uraich/ASP2026/wiki/espnow 
+[exerciseSheet]: https://github.com/uraich/ASP2026/wiki/Exercises
