@@ -95,6 +95,71 @@ while True:
     except KeyboardInterrupt:
         break
 ```
-First the network and espnow is set up and the client's MAC address is configured in ESP now. The switch is configures making use of the _Signal_ taking care of the fact that the switch delivers an active low signal. Doing this we receive a '1' when the switch is pressed.
-We set up 2 messages, one for the case that the switch is closed and the other one for the case where it is open.
-The we periodically read the switch and we communicate a state change in the switch to the espnow client.
+First the network and espnow is set up and the client's MAC address is configured in espnow. The switch is configured making use of the MicroPython _Signal_ module taking care of the fact, that the switch delivers an active low signal. Doing this, we receive a '1', when the switch is pressed.
+We set up 2 messages, one for the case that the switch is closed, and the other one for the case where it is open.
+Then we periodically read the switch and we communicate a state change to the espnow client.
+## The espnow client
+```
+# espnow.py: This simple communication program demonstrates the use of espnow
+# It uses 2 esp32 boards, one of which is equipped with a push button switch
+# When the button is pushed, a message is sent to the other esp32 and its
+# user LED goes on
+# This is the server part reading the switch and sending the message
+# Copyright (c) U. Raich, 22.4.2026
+# The program is part of the IoT workshop at the African School of Physics
+# It is released under the MIT license
+
+import network
+import sys
+from espnow import ESPNow
+from machine import Pin
+from micropython import const
+from time import sleep_ms
+
+USER_LED = const(2)
+
+user_led = Pin(USER_LED,Pin.OUT)
+user_led.off()
+
+# A WLAN interface must be active to send()/recv()
+sta = network.WLAN(network.WLAN.IF_STA)
+sta.active()
+
+mac = sta.config('mac')
+print("My MAC address is: ",end="")
+for i in range(len(mac)-1):
+    print("{:02x}:".format(mac[i]),end="")
+print("{:02x}".format(mac[len(mac)-1]))
+
+# create an espnow object
+e = ESPNow()
+e.active(True)
+
+host, msg = e.recv()
+
+while True:
+    try:
+#         user_led.toggle()
+#         sleep_ms(500)
+        host, msg = e.recv()
+        if msg:
+            print("From: ",end="")
+            for i in range(len(host)-1):
+                print("{:02x}:".format(host[i]),end="")
+            print("{:02x}".format(host[len(host)-1]),end="")
+            print(": ",end="")
+            message = msg.decode('ascii')
+            print(message)
+            if message == "Switch closed":
+                user_led.on()
+            elif message == "Switch open":
+                user_led.off()
+            else:
+                print("Unknown command")
+                
+        else:
+            print("espnow timeout")
+            
+    except KeyboardInterrupt:
+        break
+```
