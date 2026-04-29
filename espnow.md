@@ -98,7 +98,7 @@ while True:
 First the network and espnow is set up and the client's MAC address is configured in espnow. The switch is configured making use of the MicroPython _Signal_ module taking care of the fact, that the switch delivers an active low signal. Doing this, we receive a '1', when the switch is pressed.
 We set up 2 messages, one for the case that the switch is closed, and the other one for the case where it is open.
 Then we periodically read the switch and we communicate a state change to the espnow client.
-## The espnow client
+## The client (receiver)
 ```
 # espnow.py: This simple communication program demonstrates the use of espnow
 # It uses 2 esp32 boards, one of which is equipped with a push button switch
@@ -163,3 +163,4 @@ while True:
     except KeyboardInterrupt:
         break
 ```
+Again we set up the network and espnow. We also configure the GPIO pin driving the LED. Then we wait for espnow messages to come it. e.recv() returns the MAC address of the sender as a bytearray and we can print it. In addition e.recv() returns the message itself, again as a bytearray. This message is converted into a string and interpreted setting the LED correspondingly.
