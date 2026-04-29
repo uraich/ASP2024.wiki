@@ -22,11 +22,8 @@ for i in range(len(mac)-1):
     print("{:02x}:".format(mac[i]),end="")
 print("{:02x}".format(mac[len(mac)-1]))
 
-# create an espnow object
-e = ESPNow()
-e.active(True)
 ```
-This activates the network hardware, gets and prints the MAC address and enables espnow.
+This activates the network hardware and gets and prints the MAC address.
 ## The server (sender)
 ```
 # espnow.py: This simple communication program demonstrates the use of espnow
