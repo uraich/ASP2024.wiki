@@ -27,3 +27,74 @@ e = ESPNow()
 e.active(True)
 ```
 This activates the network hardware, gets and prints the MAC address and enables espnow.
+## The server (sender)
+```
+# espnow.py: This simple communication program demonstrates the use of espnow
+# It uses 2 esp32 boards, one of which is equipped with a push button switch
+# When the button is pushed, a message is sent to the other esp32 and its
+# user LED goes on
+# This is the server part reading the switch and sending the message
+# Copyright (c) U. Raich, 22.4.2026
+# The program is part of the IoT workshop at the African School of Physics
+# It is released under the MIT license
+
+import network
+import sys
+from espnow import ESPNow
+from machine import Pin, Signal
+from micropython import const
+from time import sleep_ms
+
+SWITCH = const(22)
+
+def print_switch_state(state):
+    if state:
+        print("Switch is closed")
+    else:
+        print("Switch is open")
+        
+# A WLAN interface must be active to send()/recv()
+sta = network.WLAN(network.WLAN.IF_STA)
+sta.active()
+
+mac = sta.config('mac')
+print("My MAC address is: ",end="")
+for i in range(len(mac)-1):
+    print("{:02x}:".format(mac[i]),end="")
+print("{:02x}".format(mac[len(mac)-1]))
+
+# create an espnow object
+e = ESPNow()
+e.active(True)
+peer = b'\xb4\xe6\x2d\xe9\x3d\x01' # MAC address of the device to connect to
+e.add_peer(peer)
+
+print("The peer's MAC address is: ",end="")
+for i in range(len(peer)-1):
+    print("{:02x}:".format(peer[i]),end="")
+print("{:02x}".format(peer[len(peer)-1]))
+      
+switch_pin = Pin(SWITCH,Pin.IN, Pin.PULL_UP)
+switch = Signal(switch_pin,invert=True)
+
+old_state = switch.value()
+print_switch_state(old_state)
+e.send(peer,"Starting ...")
+       
+while True:
+    try:
+        new_state = switch.value()
+        if new_state != old_state:
+            old_state = new_state
+            print_switch_state(old_state)
+            if new_state:
+                e.send(peer,"Switch closed")
+            else:
+                e.send(peer,"Switch open")
+        sleep_ms(100)
+    except KeyboardInterrupt:
+        break
+```
+First the network and espnow is set up and the client's MAC address is configured in ESP now. The switch is configures making use of the _Signal_ taking care of the fact that the switch delivers an active low signal. Doing this we receive a '1' when the switch is pressed.
+We set up 2 messages, one for the case that the switch is closed and the other one for the case where it is open.
+The we periodically read the switch and we communicate a state change in the switch to the espnow client.
