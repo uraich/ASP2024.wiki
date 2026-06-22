@@ -296,7 +296,7 @@ For all:
 - Write a program printing the MAC address of your ESP32 in standard MAC format.
 
 For the server group:
-- recover the program reading switches (only prints change of states)
+- recover the program reading switches (the one that only prints change of states)
 - Integrate this into your server program:
   - setup the network
   - setup espnow
