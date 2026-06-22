@@ -292,14 +292,14 @@ Here are the features of the class:
 
 As we will have to write 2 programs, we can split into 2 sub-groups: One group implementing the servers and the other one implementing the clients.
 For all:
-- Write a program printing the MAC address of your ESP32 in standard MAC format.
+- Write a program printing the MAC address of your ESP32 in standard MAC format.  
 For the server group:
 - recover the program reading switches (only prints change of states)
 - Integrate this into your server program:
   - setup the network
   - setup espnow
   - configure the clients MAC address in espnow
-  - read the switch and if you see a state change, communicate the new state to the client in a text message
+  - read the switch and if you see a state change, communicate the new state to the client in a text message.  
 For the client group:
 - recover the program that lights the user LED on the CPU card
 - integrate this into your client code
