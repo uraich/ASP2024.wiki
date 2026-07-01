@@ -23,7 +23,7 @@ In order to demonstrate how such an experiment is set up, we had for the 2022 ed
 * 8bit a digital to analogue converter (DAC) are available on the CPU card.
 
 
-At the 2024 edition the workshop has been extended and we added real sensors, a motor and an OLED display:
+At the 2024 edition, the workshop has been extended and we added real sensors, a motor and an OLED display:
 * SHT30 temperature and humidity sensor
 * BMP180 temperature and barometric pressure sensor
 * SSD1306 monochrome OLED display with a resultion of 128x64 pixels
