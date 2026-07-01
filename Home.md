@@ -20,7 +20,7 @@ In order to demonstrate how such an experiment is set up, we had for the 2022 ed
 * a user programmable LED is available on the CPU card. This can be used as an alarm signal
 * a 7 rgb LED chain used as a simple display device
 * a linear potentiometer simulating sensors which deliver analogue signals. A 12 bit analogue to digital converter (ADC) as well as a 
-* 8bit a digital to analogue converter (DAC) are available on the CPU card.
+* 8bit a digital to analogue converter (DAC) are available on the CPU card.<br>
 At the 2024 edition the workshop has been extended and we added real sensors, a motor and an OLED display:
 * SHT30 temperature and humidity sensor
 * BMP180 temperature and barometric pressure sensor
