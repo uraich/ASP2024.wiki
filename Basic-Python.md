@@ -17,10 +17,10 @@ Variable types are generally assigned automatically by Python.
 
     a = 5           # will assign the integer value 5 to the variable a. The # sign demotes a comment.
     a = 5.0         # will also assign the value 5 to the variable a, but this time it is the floating point value
-    b = True      # or False assigns a boolean (logic) value to the variable b. 
-    s = "Hello"    # assigns the text string Hello to the variable s
-    l = [1,2,3,4] # l is a list of numbers. You can access the list elements through an index starting from 0. So... l[2] will return 3
-    t = (1,2,3,4) # t is a tuple. Tuples are similar to lists, but they are immutable. You cannot change the values of their elements
+    b = True        # or False assigns a boolean (logic) value to the variable b. 
+    s = "Hello"     # assigns the text string Hello to the variable s
+    l = [1,2,3,4]   # l is a list of numbers. You can access the list elements through an index starting from 0. So... l[2] will return 3
+    t = (1,2,3,4)   # t is a tuple. Tuples are similar to lists, but they are immutable. You cannot change the values of their elements
 
 ## Conditions
 In programming, you must often execute some code only if a condition is true, and sometimes execute another code if not.
