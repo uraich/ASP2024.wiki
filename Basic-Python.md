@@ -23,7 +23,7 @@ Variable types are generally assigned automatically by Python.
     t = (1,2,3,4) # t is a tuple. Tuples are similar to lists, but they are immutable. You cannot change the values of their elements
 
 ## Conditions
-In programming, you must often execute some code only if a condition is true and sometimes execute another code if not.
+In programming, you must often execute some code only if a condition is true, and sometimes execute another code if not.
 
 A typical conditional Python statement looks like this:
 
