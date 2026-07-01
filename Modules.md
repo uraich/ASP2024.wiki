@@ -32,7 +32,7 @@ This is how you would go about:
 ## Writing your own functions
 It is easily possible to write your own functions and to create your own modules.
 
-Imagine you want to create a sin function which takes angles in degrees, instead of radians. Let's call the function sin_deg(degrees). It will take its parameter degrees, convert the value to radians and return the sin result, which was calculated with the sin function from the math library. You can define a function with the keyword def. The function body is again indented, like we saw in case of the conditions or the loops:
+Imagine you want to create a sin function which takes angles in degrees, instead of radians. Let's call the function sin_deg(degrees). It will take its parameter degrees, convert the value to radians and return the sin result, which was calculated with the sin function from the math library. You can define a function with the keyword _def_. The function body is again indented, like we saw in case of the conditions or the loops:
 
     from math import sin,radians
     def sin_deg(degrees):
