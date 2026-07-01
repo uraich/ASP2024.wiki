@@ -189,7 +189,7 @@ When lighting the LED, use the color from the color table.
 
 ##  Exercises on the I2C bus
 ### Finding I2C addresses
-Connect the BMP180 temperature and air pressor sensor to the WeMos D1 mini bus.
+Connect the BMP180 temperature and air pressure sensor to the WeMos D1 mini bus.
 Find the addresses of all I2C slaves connected to the bus and print them. Use the ESP32 hardware interface of the I2C bus connected to bus no. 1. The I2C interface uses the following pins:
 
 |      |  Bus number   | SCL  |  SDA  |
