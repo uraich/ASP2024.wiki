@@ -46,9 +46,9 @@ Comparison operators are:
 
 As you can see, the body of the condition is indented. All indented statements following the condition will be executed if the condition evaluates to True.
 ## Loops
-The computer is particularly good at doing repetitive task, tasks humans find boring. This is done with loops. We may want the computer to permanently check the state of a signal and only warn the user if the signal has changed.
+The computer is particularly good at doing repetitive task, tasks humans find boring. This is done with loops. We may want the computer to permanently check the state of a signal and only warn the user, if the signal has changed.
 
-There are different types of loops. The ones we will use are the while loop which runs as long as a certain condition is true and a for loop, which runs a predetermined number of times. Again the statements of the loop body are indented. Of course, you can create a loop with a loop, in which case the loop header of the inner loop will be indented once while the body of the inner loop will be indented twice.
+There are different types of loops. The ones we will use are the while loop, which runs as long as a certain condition is true and a for loop, which runs a predetermined number of times. Again the statements of the loop body are indented. Of course, you can create a loop within a loop (nested loops), in which case the loop header of the inner loop will be indented once while the body of the inner loop will be indented twice.
 
     while True:
         print("Hello")     # This will print Hello forever
