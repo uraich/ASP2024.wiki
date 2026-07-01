@@ -1,6 +1,6 @@
 # Motors
 ## Introduction
-In experiments often sensors must be move to a particular position to make measurements. This is accomplished with electric motors. Depending on the application different types of motors are used:
+In experiments often sensors must be moved to a particular position to make measurements. This is accomplished with electric motors. Depending on the application different types of motors are used:
 * DC motors for continuous movements
 * Servo motors if you must move to a predefined angle
 * Stepping motors if movement to a predefined position is needed
