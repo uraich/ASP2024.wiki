@@ -8,7 +8,7 @@ is **not** a mathematical equation in Python. It says that the sum of the b and 
  
     div = a // b.
 
-After you typed the program, please save it in a file on the PC (file ->save as). Then press the green button to run it.
+After you typed the program, please save it in a file on the PC (File -> Save as). Then press the green button to run it.
 
 ![assignments](images/assignments.png)
 
