@@ -41,7 +41,7 @@ Comparison operators are:
 
 * < smaller than, <= smaller or equal
 * \> bigger than, >= bigger or equal
-* == equal # be careful here. A typical error is the omission of the second "=" in which case you get an assignment instead of a condition
+* == equal **Attention!** be careful here. A typical error is the omission of the second "=" in which case you get an assignment instead of a condition
 * != not equal
 
 As you can see, the body of the condition is indented. All indented statements following the condition will be executed if the condition evaluates to True.
