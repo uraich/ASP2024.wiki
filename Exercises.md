@@ -110,6 +110,8 @@ Like this, we can easily see that for an angle of 30° and 60° the distance cov
 ![trajectories_V2](images/trajectories_V2.png)
 
 ## Exercises on the user LED on the CPU card
+Switch the Led on and off using the REPL (shell window on thonny)
+
 Write a program that blinks the user programmable LED on the CPU card at a frequency of 1 Hz (500 ms on, 500 ms off)
 
 Write a function that blinks the LED once with a delay that is passed as a parameter:
